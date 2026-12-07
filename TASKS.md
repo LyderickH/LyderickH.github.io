@@ -126,3 +126,11 @@ Sources : dépôts `vca2-hub` (CLAUDE.md, TASKS.md, PITCH-TRUKODA.md, notes-jury
 - [ ] À confirmer : 100/100 Regis vient de l'audit d'entraînement (10h24) ; le score officiel n'est pas noté dans le hub
 - [ ] Liens trukoda.vercel.app non testés depuis le conteneur (403 du proxy)
 - [ ] Préexistant : le CV A4 déborde de 404 px à 390 px (page A4 fixe, style figé)
+
+# TruKoda en avant (accueil et À propos)
+
+Critère de fin : accueil et À propos affichés dans Chromium (1366 et 390 px, FR et EN) sans erreur JS ni défilement horizontal ; en ligne après fusion.
+
+- [x] Accueil : TruKoda en projet phare (badge « Hackathon · 3e place »)
+- [x] Accueil : projet 8 en tête des « Autres projets », Suivi bancaire (projet 2) retiré de l'accueil (reste dans la liste)
+- [x] À propos : paragraphe sur la 3e place et TruKoda dans « Mon parcours », lien vers le projet
