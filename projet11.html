@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TruKoda : 3e place à la Vibe Coding Arena II - Lydérick Henry</title>
+  <meta name="description" data-en-content="TruKoda, built in one weekend at the Vibe Coding Arena II (EuraTechnologies, Lille): a rotating code that proves who is on the phone before a sensitive bank transfer. 3rd place." content="TruKoda, construit en un week-end à la Vibe Coding Arena II (EuraTechnologies, Lille) : un code qui change pour prouver qui est au téléphone avant un virement sensible. 3e place." />
+  <link rel="icon" href="favicon.png" type="image/png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=Source+Sans+3:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <script>
+    (function () {
+      var saved = localStorage.getItem('theme');
+      document.documentElement.setAttribute('data-theme', saved === 'dark' ? 'dark' : 'light');
+    })();
+  </script>
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <script src="js/site-nav.js" defer></script>
+  <script src="js/slider.js" defer></script>
+  <script src="js/i18n.js" defer></script>
+  <style>
+    /* Diapositives carrées : on limite la largeur pour garder le cadre lisible sans défiler */
+    .p11-slides .slider-container { max-width: 720px; margin-inline: auto; }
+  </style>
+</head>
+
+<body data-en-doctitle="TruKoda: 3rd place at the Vibe Coding Arena II - Lydérick Henry">
+
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <nav class="site-nav"></nav>
+
+  <header class="page-header">
+    <div class="container">
+      <a href="projets.html" class="back-link" data-en="← Projects">← Projets</a>
+      <h1 data-en="TruKoda: 3rd place at the Vibe Coding Arena II">TruKoda : 3e place à la Vibe Coding Arena II</h1>
+      <p class="page-lead" data-en="A hackathon at EuraTechnologies (Lille, 5 and 6 December 2026), &quot;Shield the Business&quot; arena. In one weekend, a team of three built TruKoda: before a sensitive transfer, you call the person back on a known number and ask for their code. Wrong code, nothing gets paid. Our team finished 3rd.">Hackathon à EuraTechnologies (Lille, 5 et 6 décembre 2026), arène « Shield the Business ». En un week-end, une équipe de trois a construit TruKoda : avant un virement sensible, on rappelle la personne sur un numéro connu et on lui demande son code. Pas le bon code, on ne paie rien. Notre équipe a terminé 3e.</p>
+    </div>
+  </header>
+
+  <main id="contenu" class="container">
+
+    <div class="button-container" style="margin-block: var(--space-6) var(--space-8);">
+      <a href="https://trukoda.vercel.app" class="btn btn-primary" target="_blank" rel="noopener" data-en="↗ Open TruKoda">↗ Ouvrir TruKoda</a>
+      <a href="https://trukoda.vercel.app/demo" class="modern-btn" target="_blank" rel="noopener" data-en="Demo video (1 min 52, subtitled)">Vidéo de démonstration (1 min 52, sous-titrée)</a>
+      <a href="https://trukoda.vercel.app/presentation" class="modern-btn" target="_blank" rel="noopener" data-en="Final pitch deck">Présentation de la finale</a>
+    </div>
+
+    <section class="content-section">
+      <div class="kpi-grid">
+        <div class="kpi-card">
+          <span class="kpi-value" data-en="3rd">3e</span>
+          <span class="kpi-label" data-en="Place at the hackathon">Place au hackathon</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-value">28 h 30</span>
+          <span class="kpi-label" data-en="From first line to submission">De la première ligne au dépôt</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-value">163</span>
+          <span class="kpi-label" data-en="Automated tests passing">Tests automatisés au vert</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-value">100/100</span>
+          <span class="kpi-label" data-en="Code quality audit (Regis)">Audit qualité du code (Regis)</span>
+        </div>
+      </div>
+
+      <h2 data-en="The problem">Le problème</h2>
+      <p data-en="An e-mail from a supplier: &quot;New bank details, 18,400 euros to transfer today.&quot; Same logo, same signature. Fake-supplier and fake-CEO fraud cost French companies hundreds of millions of euros a year (Banque de France, OSMP). The known fix is to call back, but only 41% of companies do it (Allianz Trade x Odoxa, 2026), and on the phone nothing proves it is really the right person: a voice can now be cloned.">Un courriel d'un fournisseur : « Nouveau RIB, 18 400 euros à virer aujourd'hui. » Même logo, même signature. La fraude au faux fournisseur et au faux président coûte des centaines de millions d'euros par an aux entreprises françaises (Banque de France, OSMP). La parade connue est de rappeler, mais seules 41 % des entreprises le font (Allianz Trade x Odoxa, 2026), et au téléphone rien ne prouve que c'est bien la bonne personne : une voix se clone aujourd'hui.</p>
+
+      <div class="callout">
+        <span class="callout-label" data-en="Why this idea">Pourquoi cette idée</span>
+        <p data-en="Transfer fraud is something you know from finance and audit: payment controls, changes of bank details, segregation of duties. TruKoda applies two-factor authentication to people: the company verifies the person, not just the account.">La fraude au virement, on la connaît par la finance et l'audit : contrôles des paiements, changements de RIB, séparation des tâches. TruKoda applique la double authentification aux échanges : l'entreprise vérifie la personne, pas seulement le compte.</p>
+      </div>
+    </section>
+
+    <section class="content-section p11-slides">
+      <div class="slider-container">
+        <div class="slider-wrapper">
+          <img src="projets/projet11/finale-1.webp" alt="Diapositive 1 de la finale : 250 000 € perdus à cause d'un simple mail" data-en-alt="Final slide 1: 250,000 euros lost to a single e-mail" class="slide active" width="1080" height="1080">
+          <img src="projets/projet11/finale-2.webp" alt="Diapositive 2 : un doute ? Rappelez, demandez le code" data-en-alt="Slide 2: in doubt? Call back and ask for the code" class="slide" width="1080" height="1080" loading="lazy">
+          <img src="projets/projet11/finale-3.webp" alt="Diapositive 3 : l'accueil, la page produit et les tarifs en ligne" data-en-alt="Slide 3: the landing page, product page and pricing, live" class="slide" width="1080" height="1080" loading="lazy">
+          <img src="projets/projet11/finale-4.webp" alt="Diapositive 5 : concurrence et positionnement" data-en-alt="Slide 5: competition and positioning" class="slide" width="1080" height="1080" loading="lazy">
+          <img src="projets/projet11/finale-5.webp" alt="Diapositive 6 : modèle économique et tarifs" data-en-alt="Slide 6: business model and pricing" class="slide" width="1080" height="1080" loading="lazy">
+          <img src="projets/projet11/finale-6.webp" alt="Diapositive 8 : ce qui a été livré en un week-end" data-en-alt="Slide 8: what was shipped in one weekend" class="slide" width="1080" height="1080" loading="lazy">
+
+          <div class="slide-controls">
+            <button class="slide-btn prev" type="button" aria-label="Image précédente" data-en-aria-label="Previous image">‹</button>
+            <button class="slide-btn next" type="button" aria-label="Image suivante" data-en-aria-label="Next image">›</button>
+          </div>
+
+          <div class="slide-indicators">
+            <button class="indicator active" type="button" data-slide="0" aria-label="Image 1"></button>
+            <button class="indicator" type="button" data-slide="1" aria-label="Image 2"></button>
+            <button class="indicator" type="button" data-slide="2" aria-label="Image 3"></button>
+            <button class="indicator" type="button" data-slide="3" aria-label="Image 4"></button>
+            <button class="indicator" type="button" data-slide="4" aria-label="Image 5"></button>
+            <button class="indicator" type="button" data-slide="5" aria-label="Image 6"></button>
+          </div>
+
+          <div class="counter" id="counter">1 / 6</div>
+        </div>
+
+        <div class="caption">
+          <h3 id="caption-title">Le problème</h3>
+          <p id="caption-text">Un faux fournisseur demande un changement de RIB : l'entreprise paie sur le compte de l'escroc.</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="separator"></div>
+
+    <section class="content-section">
+      <h2 data-en="My role">Mon rôle</h2>
+      <p data-en="Team captain, and the only one writing code. I designed, built and deployed the application with Claude Code, from Saturday 9:30 am to Sunday 2 pm, while Jean-François handled the market, the figures and the business model, and Marc the users, the story and interface testing.">Capitaine de l'équipe et seul à coder. J'ai conçu, construit et mis en ligne l'application avec Claude Code, du samedi 9h30 au dimanche 14h, pendant que Jean-François portait le marché, les chiffres et le modèle économique, et Marc les utilisateurs, le récit et les tests de l'interface.</p>
+      <ul>
+        <li data-en="&lt;strong&gt;Agent-driven build:&lt;/strong&gt; sub-agents working in parallel (bug hunt, market research, subtitled demo videos), and a jury simulated on the official /25 grid every few hours to decide what to improve next (16/25 on Saturday morning, 19/25 on Sunday).">
+          <strong>Construction pilotée par agents :</strong> sous-agents en parallèle (chasse aux bugs, étude de marché, vidéos de démonstration sous-titrées) et jury simulé sur la grille officielle /25 toutes les quelques heures pour choisir quoi améliorer (16/25 le samedi matin, 19/25 le dimanche).
+        </li>
+        <li data-en="&lt;strong&gt;Always a working version online:&lt;/strong&gt; every change goes through a pull request, the same checks run on GitHub, and an end-to-end test runs against production (65 checks out of 65).">
+          <strong>Toujours une version en ligne qui marche :</strong> chaque changement passe par une pull request, les mêmes contrôles tournent sur GitHub, et un essai de bout en bout passe contre la production (65 contrôles sur 65).
+        </li>
+        <li data-en="&lt;strong&gt;Demo:&lt;/strong&gt; subtitled videos recorded from the real application for the 3-minute battle and the 5-minute final, since the jury watched without sound.">
+          <strong>Démo :</strong> vidéos sous-titrées tournées dans la vraie application pour la battle (3 minutes) et la finale (5 minutes), le jury regardant sans le son.
+        </li>
+      </ul>
+    </section>
+
+    <div class="separator"></div>
+
+    <section class="content-section">
+      <details class="project-details">
+        <summary><h2 class="project-details-title" data-en="How it works and stack">Fonctionnement et technique</h2></summary>
+        <div class="project-details-body">
+      <ul>
+        <li data-en="&lt;strong&gt;The code:&lt;/strong&gt; 6 characters that change every 5 minutes (1 hour or 24 hours on request), computed like a banking one-time password (HMAC-SHA256, as in RFC 4226). Each code is specific to one relationship between two companies.">
+          <strong>Le code :</strong> 6 caractères qui changent toutes les 5 minutes (1 heure ou 24 heures au choix), calculés comme un code bancaire à usage unique (HMAC-SHA256, comme la RFC 4226). Chaque code est propre à une relation entre deux entreprises.
+        </li>
+        <li data-en="&lt;strong&gt;No secret stored:&lt;/strong&gt; each secret is derived on demand from a server key (HKDF), nothing is written to the database, and no secret ever reaches the browser.">
+          <strong>Aucun secret stocké :</strong> chaque secret est dérivé à la demande d'une clé du serveur (HKDF), rien n'est écrit en base, et aucun secret n'arrive dans le navigateur.
+        </li>
+        <li data-en="&lt;strong&gt;Server-side check:&lt;/strong&gt; constant-time comparison, 5 attempts per window, single-use code, and an audit log of every verification, exportable to CSV.">
+          <strong>Vérification côté serveur :</strong> comparaison en temps constant, 5 essais par fenêtre, code à usage unique, et journal de chaque vérification exportable en CSV.
+        </li>
+        <li data-en="&lt;strong&gt;Accounts and teams:&lt;/strong&gt; two-factor authentication with backup codes, passwords following NIST SP 800-63B, three permission levels, and an internal team against fake-CEO fraud.">
+          <strong>Comptes et équipes :</strong> double authentification avec codes de secours, mots de passe selon NIST SP 800-63B, trois niveaux de droits, et une équipe interne contre la fraude au président.
+        </li>
+        <li data-en="&lt;strong&gt;Business:&lt;/strong&gt; monthly subscription through Stripe (card or SEPA direct debit), three plans from 49 euros excl. VAT; invited suppliers use it for free. An Odoo 18 module blocks a payment until the code is confirmed (prototype).">
+          <strong>Côté business :</strong> abonnement mensuel par Stripe (carte ou prélèvement SEPA), trois forfaits dès 49 € HT ; les fournisseurs invités l'utilisent gratuitement. Un module Odoo 18 bloque un paiement tant que le code n'est pas confirmé (prototype).
+        </li>
+      </ul>
+      <ul class="tag-list" style="margin-top: var(--space-4);">
+        <li class="tag">Next.js</li><li class="tag">React</li><li class="tag">TypeScript</li><li class="tag">Supabase (Postgres)</li><li class="tag">Stripe</li><li class="tag">Vercel</li><li class="tag">GitHub Actions</li><li class="tag">Odoo</li><li class="tag">Claude Code</li>
+      </ul>
+        </div>
+      </details>
+    </section>
+
+    <div class="separator"></div>
+
+    <section class="content-section">
+      <h2 data-en="Key takeaways">Ce que j'en retiens</h2>
+      <ul>
+        <li data-en="&lt;strong&gt;A finance problem first:&lt;/strong&gt; the idea comes from payment controls, not from the technology. That is what made the pitch credible to the jury.">
+          <strong>Un problème de finance d'abord :</strong> l'idée vient des contrôles de paiement, pas de la technique. C'est ce qui a rendu le pitch crédible devant le jury.
+        </li>
+        <li data-en="&lt;strong&gt;Agentic AI needs a method:&lt;/strong&gt; checkpoints, tests, a stable version online at all times, and proof before every merge. Speed comes from that discipline, not from the volume of code.">
+          <strong>L'IA agentique demande une méthode :</strong> points d'étape, tests, une version stable toujours en ligne et une preuve avant chaque fusion. La vitesse vient de cette discipline, pas du volume de code.
+        </li>
+        <li data-en="&lt;strong&gt;Show only what works:&lt;/strong&gt; every claim in the pitch was backed by the application or a cited source; the Odoo module was presented as a prototype, never as an integration.">
+          <strong>Ne montrer que ce qui marche :</strong> chaque affirmation du pitch s'appuyait sur l'application ou sur une source citée ; le module Odoo a été présenté comme un prototype, jamais comme une intégration.
+        </li>
+      </ul>
+      <p class="embed-note" data-en="The people and companies in the examples are fictitious. The source code is private.">Les personnes et les entreprises des exemples sont fictives. Le code source est privé.</p>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-links">
+          <a href="mailto:lyderickhenry@hotmail.fr">lyderickhenry@hotmail.fr</a>
+          <a href="https://www.linkedin.com/in/lyderickhenry/" target="_blank" rel="noopener">linkedin.com/in/lyderickhenry</a>
+          <a href="cv.html">CV</a>
+        </div>
+        <p class="footer-meta">© <span id="year"></span> · Lydérick Henry · Lille, FR</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    window.SLIDER_CAPTIONS = [
+      { title: "Le problème", text: "Un faux fournisseur demande un changement de RIB : l'entreprise paie sur le compte de l'escroc." },
+      { title: "La solution", text: "On rappelle au numéro connu et on demande le code TruKoda. Le vrai contact l'a sur son écran, l'escroc ne peut pas le deviner." },
+      { title: "Déjà en ligne", text: "Accueil, page produit, tarifs, inscription et paiement : de la page d'accueil au premier code en quelques minutes." },
+      { title: "Concurrence et positionnement", text: "Les solutions existantes vérifient le compte bancaire ; TruKoda vérifie la personne au bout du fil." },
+      { title: "Modèle économique", text: "Trois forfaits mensuels (49 €, 159 €, à partir de 499 € HT). Le client paie, ses fournisseurs invités jamais." },
+      { title: "Ce qui a été livré", text: "En un week-end : une application en ligne, une page d'accueil avec paiement, la double authentification, un journal d'audit et un module Odoo en prototype." }
+    ];
+
+    window.SLIDER_CAPTIONS_EN = [
+      { title: "The problem", text: "A fake supplier asks for a change of bank details: the company pays into the fraudster's account." },
+      { title: "The solution", text: "Call back on the known number and ask for the TruKoda code. The real contact has it on screen; the fraudster cannot guess it." },
+      { title: "Already live", text: "Landing page, product page, pricing, sign-up and payment: from the landing page to the first code in a few minutes." },
+      { title: "Competition and positioning", text: "Existing solutions verify the bank account; TruKoda verifies the person on the line." },
+      { title: "Business model", text: "Three monthly plans (49, 159, from 499 euros excl. VAT). The customer pays, invited suppliers never do." },
+      { title: "What was shipped", text: "In one weekend: a live application, a landing page with payment, two-factor authentication, an audit log and an Odoo module prototype." }
+    ];
+  </script>
+</body>
+</html>

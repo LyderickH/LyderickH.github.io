@@ -109,3 +109,20 @@ Critère de fin : 72 chargements Chromium sans défaut, 0 tiret cadratin, blocs 
 - [x] Tirets cadratins « — » supprimés partout (6 visibles + traductions)
 - [x] Pages projet : contexte, chiffres, captures et « L'essentiel » visibles ; détails repliés dans « Le détail »-type (11 blocs sur 10 pages)
 - [x] Boutons sous la présentation : « Me contacter » retiré (doublon avec le bloc de fin et le menu) ; blocs repliables plus aérés
+
+# Projet TruKoda (Vibe Coding Arena II, 3e place) et ligne de CV
+
+Critère de fin : projet11, projets, CV web et CV A4 affichés dans Chromium (1366 et 390 px) sans erreur JS ni nouveau défilement horizontal ; compteur à 11 ; CV A4 toujours sur une page ; poussé sur `claude/affectionate-ritchie-9c8h8o`.
+
+Sources : dépôts `vca2-hub` (CLAUDE.md, TASKS.md, PITCH-TRUKODA.md, notes-jury.md) et `vca2-mvp` (README, diapositives de finale).
+
+- [x] `projet11.html` : TruKoda, chapô, chiffres clés, diaporama de 6 diapositives de la finale, rôle, technique repliée, enseignements, FR et EN
+- [x] Images `projets/projet11/` (diapositives 1, 2, 3, 5, 6, 8 en WebP ; couverture 16:10). Diapositive 7 (photos de l'équipe) non reprise
+- [x] Carte en tête de `projets.html`, compteur et chapô à 11, recherche « hackathon »
+- [x] Fin de page et projet suivant (`js/site-nav.js`), `index.html` (« Voir les 11 projets »), `js/i18n.js`, `sync-nav.js`, `PRODUCT.md`
+- [x] CV web : section « Certifications et prix », ligne 3e place
+- [x] CV A4 : « CERTIFICATIONS ET PRIX », une ligne, style inchangé, toujours une page
+- [ ] À confirmer : 3e place de la finale ou de l'arène « Shield the Business »
+- [ ] À confirmer : 100/100 Regis vient de l'audit d'entraînement (10h24) ; le score officiel n'est pas noté dans le hub
+- [ ] Liens trukoda.vercel.app non testés depuis le conteneur (403 du proxy)
+- [ ] Préexistant : le CV A4 déborde de 404 px à 390 px (page A4 fixe, style figé)
