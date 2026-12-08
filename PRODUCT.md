@@ -36,7 +36,7 @@ Comptable venu à la data, pas l'inverse. Lydérick comprend comment un chiffre 
 
 Fonctionnalités en place :
 
-- 18 pages : accueil, à propos, projets, onze pages projet, mémoire, explorateur open data, CV, contact.
+- 19 pages : accueil, à propos, projets, douze pages projet, mémoire, explorateur open data, CV, contact.
 - Page projets filtrable par famille d'outils (Power BI, Python et IA, Cloud et SQL, Tableau, Excel).
 - Bascule de langue FR / EN et bascule de thème clair / sombre, mémorisées dans le navigateur.
 - Démos intégrées par iframe, chargées à la demande : rapport Power BI (projet 1, sous licence), Regex par l'exemple (projet 10), explorateur open data (hébergé sur Hugging Face Spaces).
@@ -64,7 +64,7 @@ Points non décidés :
 
 ## Evidence on Hand
 
-- **Onze projets**, documentés dans `projet1.html` à `projet11.html`, livrables dans `projets/projet1/` à `projets/projet11/` : Power BI (immobilier, suivi bancaire, restauration, accidents et assurance, Power BI × Claude), Excel SIG / CAF, revue de presse automatisée en Python, Tableau, pipeline GCP (BigQuery, Dataform, Looker Studio), Regex par l'exemple, TruKoda (hackathon Vibe Coding Arena II, 3e place).
+- **Douze projets**, documentés dans `projet1.html` à `projet12.html`, livrables dans `projets/projet1/` à `projets/projet12/` : Power BI (immobilier, suivi bancaire, restauration, accidents et assurance, Power BI × Claude), Excel SIG / CAF, revue de presse automatisée en Python, Tableau, pipeline GCP (BigQuery, Dataform, Looker Studio), Regex par l'exemple, TruKoda (hackathon Vibe Coding Arena II, 3e place), Lumina 2026 Planner (concours Battle of the Frames de Pigment, résultat annoncé le 10 décembre 2026).
 - **Mémoire de M2** sur l'IA générative en audit, 67 répondants : PDF, protocole, notebook exécuté et support de soutenance dans `projets/memoire/`, page `memoire.html`.
 - **Parcours** détaillé dans `cv.html` : collaborateur comptable (Humafin Coop), contrôleur de gestion (CIC Nord Ouest), auditeur IT (Forvis Mazars), consultant FAAS (EY, depuis octobre 2026), Master CGAO Big Data à l'IAE Lille.
 - **Absences à ne pas combler par invention :** aucun témoignage, aucune recommandation, aucun client nommé en dehors des employeurs, aucune mesure d'impact chiffrée des projets. Le projet « accidents et assurance » est une commande fictive issue d'un test de recrutement et doit rester présenté comme tel.
