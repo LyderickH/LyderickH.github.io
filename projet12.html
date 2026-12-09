@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lumina 2026 Planner : où l'année va-t-elle atterrir ? - Lydérick Henry</title>
+  <meta name="description" data-en-content="Lumina 2026 Planner, my entry to Pigment's Battle of the Frames: one Frame, five views, that tells a CFO where 2026 will land and lets them test six levers for the second half." content="Lumina 2026 Planner, ma participation au Battle of the Frames de Pigment : une Frame, cinq vues, qui dit au directeur financier où 2026 va atterrir et lui fait tester six leviers sur le second semestre." />
+  <link rel="icon" href="favicon.png" type="image/png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=Source+Sans+3:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <script>
+    (function () {
+      var saved = localStorage.getItem('theme');
+      document.documentElement.setAttribute('data-theme', saved === 'dark' ? 'dark' : 'light');
+    })();
+  </script>
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <script src="js/site-nav.js" defer></script>
+  <script src="js/slider.js" defer></script>
+  <script src="js/i18n.js" defer></script>
+  <style>
+    .p12-video { display: block; width: 100%; height: auto; border: 1px solid var(--rule); background: #0b3a44; }
+  </style>
+</head>
+
+<body data-en-doctitle="Lumina 2026 Planner: where will the year land? - Lydérick Henry">
+
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <nav class="site-nav"></nav>
+
+  <header class="page-header">
+    <div class="container">
+      <a href="projets.html" class="back-link" data-en="← Projects">← Projets</a>
+      <h1 data-en="Lumina 2026 Planner: where will the year land?">Lumina 2026 Planner : où l'année va-t-elle atterrir ?</h1>
+      <p class="page-lead" data-en="My entry to the Battle of the Frames, a competition run by Pigment (EPM software) from 19 November to 6 December 2026. From a fictional company's data, I built a planning page for a CFO: it says where 2026 will land against budget, explains why, and lets them test their decisions for July to December. Winners are announced on 10 December 2026.">Ma participation au Battle of the Frames, concours organisé par Pigment (logiciel d'EPM) du 19 novembre au 6 décembre 2026. À partir des données d'une entreprise fictive, j'ai construit une page de pilotage pour un directeur financier : elle dit où 2026 va atterrir face au budget, explique pourquoi, et lui fait tester ses décisions de juillet à décembre. Les lauréats sont annoncés le 10 décembre 2026.</p>
+    </div>
+  </header>
+
+  <main id="contenu" class="container">
+
+    <section class="content-section" style="margin-block: var(--space-6) var(--space-8);">
+      <video class="p12-video" controls preload="none" playsinline poster="projets/projet12/poster.jpg" width="1856" height="1156" aria-label="Vidéo de démonstration de Lumina 2026 Planner, 1 min 22, sous-titrée en anglais" data-en-aria-label="Lumina 2026 Planner demo video, 1 min 22, English captions">
+        <source src="projets/projet12/demo.mp4" type="video/mp4">
+      </video>
+      <p class="embed-note" data-en="Demo video (1 min 22), captions in English like the interface: the competition and its jury work in English.">Vidéo de démonstration (1 min 22), sous-titres en anglais comme l'interface : le concours et son jury travaillent en anglais.</p>
+    </section>
+
+    <section class="content-section">
+      <div class="kpi-grid">
+        <div class="kpi-card">
+          <span class="kpi-value">5</span>
+          <span class="kpi-label" data-en="Linked views in one Frame">Vues reliées dans une seule Frame</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-value">6</span>
+          <span class="kpi-label" data-en="What-if levers for Jul-Dec 2026">Leviers de simulation sur juillet-décembre</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-value">10</span>
+          <span class="kpi-label" data-en="Scenarios: 5 reference, 5 free slots">Scénarios : 5 de référence, 5 libres</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-value">19/19</span>
+          <span class="kpi-label" data-en="Data checks against the source file">Contrôles de données face au fichier source</span>
+        </div>
+      </div>
+
+      <h2 data-en="The problem">Le problème</h2>
+      <p data-en="Lumina is a fictional connected-devices company provided by Pigment: 18 products, 24 countries, 5 sales channels, monthly sales from January 2024 to June 2026 (27,135 rows) and a budget without a channel axis. Its CFO asks six questions, the last of which drives the whole Frame: if the year continues as it has started, where will 2026 land?">Lumina est une entreprise fictive d'objets connectés fournie par Pigment : 18 produits, 24 pays, 5 canaux de vente, des ventes mensuelles de janvier 2024 à juin 2026 (27 135 lignes) et un budget sans axe canal. Son directeur financier pose six questions, dont la dernière guide toute la Frame : si l'année continue comme elle a commencé, où 2026 va-t-elle atterrir ?</p>
+
+      <div class="callout">
+        <span class="callout-label" data-en="What the data says">Ce que disent les données</span>
+        <p data-en="The gap to budget is a price problem, not a volume problem. In the first half of 2026, volume adds USD 0.3M, price takes away USD 4.1M and exchange rates add back USD 3.2M: Lumina sells the planned quantities, but about 2% cheaper. The cause is measurable: 7.8% discount given against 5.9% assumed in the budget, and a net price below budget 18 months out of 18. Taking back 0.6 point of discount brings the year back on budget, if volumes hold.">L'écart au budget est une affaire de prix, pas de volume. Au premier semestre 2026, le volume apporte 0,3 M USD, le prix en retire 4,1 et le change en rend 3,2 : Lumina vend les quantités prévues, mais environ 2 % moins cher. La cause se mesure : 7,8 % de remise accordée contre 5,9 % supposée au budget, et un prix net sous le budget 18 mois sur 18. Reprendre 0,6 point de remise ramène l'année sur le budget, si les volumes tiennent.</p>
+      </div>
+    </section>
+
+    <section class="content-section">
+      <div class="slider-container">
+        <div class="slider-wrapper">
+          <img src="projets/projet12/vue-1-accueil.webp" alt="Accueil : les six questions du directeur financier, une réponse chiffrée par question" data-en-alt="Home: the CFO's six questions, one figure per question" class="slide active" width="1856" height="1088">
+          <img src="projets/projet12/vue-2-history.webp" alt="History : flux du chiffre d'affaires de l'origine de fabrication à la région, au canal et à la catégorie" data-en-alt="History: revenue flow from manufacturing origin to region, channel and category" class="slide" width="1856" height="1088" loading="lazy">
+          <img src="projets/projet12/vue-3-actual-budget.webp" alt="Actual vs Budget : pont de l'écart en volume, prix et change, janvier-juin 2026" data-en-alt="Actual vs Budget: variance bridge in volume, price and FX, Jan-Jun 2026" class="slide" width="1856" height="1088" loading="lazy">
+          <img src="projets/projet12/vue-4-what-if.webp" alt="What-if : le curseur de remise fait bouger l'atterrissage de l'année" data-en-alt="What-if: the discount slider moves the year's landing" class="slide" width="1840" height="1088" loading="lazy">
+          <img src="projets/projet12/vue-5-landing.webp" alt="Year-End Landing : atterrissage 2026 du scénario, écart au budget et au scénario de base" data-en-alt="Year-End Landing: the scenario's 2026 landing, gap to budget and to the baseline" class="slide" width="1856" height="1088" loading="lazy">
+          <img src="projets/projet12/vue-6-scenarios.webp" alt="Comparaison des scénarios levier par levier" data-en-alt="Scenarios compared lever by lever" class="slide" width="1856" height="1088" loading="lazy">
+
+          <div class="slide-controls">
+            <button class="slide-btn prev" type="button" aria-label="Image précédente" data-en-aria-label="Previous image">‹</button>
+            <button class="slide-btn next" type="button" aria-label="Image suivante" data-en-aria-label="Next image">›</button>
+          </div>
+
+          <div class="slide-indicators">
+            <button class="indicator active" type="button" data-slide="0" aria-label="Image 1"></button>
+            <button class="indicator" type="button" data-slide="1" aria-label="Image 2"></button>
+            <button class="indicator" type="button" data-slide="2" aria-label="Image 3"></button>
+            <button class="indicator" type="button" data-slide="3" aria-label="Image 4"></button>
+            <button class="indicator" type="button" data-slide="4" aria-label="Image 5"></button>
+            <button class="indicator" type="button" data-slide="5" aria-label="Image 6"></button>
+          </div>
+
+          <div class="counter" id="counter">1 / 6</div>
+        </div>
+
+        <div class="caption">
+          <h3 id="caption-title">Home</h3>
+          <p id="caption-text">Le verdict dès l'ouverture : au rythme actuel, 2026 atterrit à 486,6 M USD, 0,4 % sous le budget. Six cartes, une par question du directeur financier.</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="separator"></div>
+
+    <section class="content-section">
+      <h2 data-en="What I built">Ce que j'ai construit</h2>
+      <ul>
+        <li data-en="&lt;strong&gt;One Frame, five views:&lt;/strong&gt; Home (the verdict and six indicators), History (2024-2025: seasons, growth, launches, channels), Actual vs Budget (volume, price and FX bridge, reported or at constant currency), What-if (six levers for July-December) and Year-End Landing (where the year lands and what each lever contributes).">
+          <strong>Une Frame, cinq vues :</strong> Home (le verdict et six indicateurs), History (2024-2025 : saisons, croissance, lancements, canaux), Actual vs Budget (pont volume, prix et change, publié ou à taux constant), What-if (six leviers pour juillet-décembre) et Year-End Landing (où l'année atterrit et ce qu'apporte chaque levier).
+        </li>
+        <li data-en="&lt;strong&gt;Decisions and assumptions kept apart:&lt;/strong&gt; prices, products (a new generation, a retirement) and markets (opening a range or a channel in a country) are decisions; demand, channel momentum and exchange rates are assumptions. Actual January-June is locked and never moves.">
+          <strong>Décisions et hypothèses séparées :</strong> prix, produits (nouvelle génération, retrait) et marchés (ouvrir une gamme ou un canal dans un pays) sont des décisions ; demande, dynamique des canaux et change sont des hypothèses. Le réel de janvier à juin est verrouillé et ne bouge jamais.
+        </li>
+        <li data-en="&lt;strong&gt;Scenarios that can be saved:&lt;/strong&gt; five locked reference scenarios (Baseline, Headwind, Tailwind…) and five free slots to save, reopen, compare and mark as the chosen plan. The Frame always opens on the baseline, never on the previous visitor's scenario.">
+          <strong>Des scénarios qu'on enregistre :</strong> cinq scénarios de référence verrouillés (Baseline, Headwind, Tailwind…) et cinq emplacements libres pour enregistrer, rouvrir, comparer et désigner le plan retenu. La Frame s'ouvre toujours sur la prévision de base, jamais sur le scénario du visiteur précédent.
+        </li>
+        <li data-en="&lt;strong&gt;A figure you can trust:&lt;/strong&gt; a &quot;Data checks passed&quot; badge compares 19 model totals with the control totals of the source file, and every chart has a &quot;View as table&quot; link.">
+          <strong>Un chiffre qu'on peut croire :</strong> un badge « Data checks passed » compare 19 totaux du modèle aux totaux de contrôle du fichier source, et chaque graphique a son lien « View as table ».
+        </li>
+      </ul>
+    </section>
+
+    <div class="separator"></div>
+
+    <section class="content-section">
+      <details class="project-details">
+        <summary><h2 class="project-details-title" data-en="Method and stack">Méthode et technique</h2></summary>
+        <div class="project-details-body">
+      <ul>
+        <li data-en="&lt;strong&gt;Plan before building:&lt;/strong&gt; a build plan in nine prompts, written with Claude and reviewed against the rules, its own consistency and the jury's four criteria, then pasted one by one into Pigment's Modeler Agent.">
+          <strong>Un plan avant de construire :</strong> un plan de construction en neuf prompts, rédigé avec Claude et relu face au règlement, à sa propre cohérence et aux quatre critères du jury, puis collé un par un dans le Modeler Agent de Pigment.
+        </li>
+        <li data-en="&lt;strong&gt;Control values at every step:&lt;/strong&gt; after each prompt, the model's figures are compared with expected values (load totals, variance bridge, baseline, one lever at a time) before moving on.">
+          <strong>Des valeurs de contrôle à chaque étape :</strong> après chaque prompt, les chiffres du modèle sont comparés à des valeurs attendues (totaux du chargement, pont d'écart, prévision de base, un levier à la fois) avant de passer à la suite.
+        </li>
+        <li data-en="&lt;strong&gt;Calculations in the model, not in the page:&lt;/strong&gt; the variance bridge (volume, price, FX) adds up exactly at every level, the baseline applies each product and country's first-half pace to the second half, and the six levers apply in a fixed order so their effects add up in the landing bridge.">
+          <strong>Les calculs dans le modèle, pas dans la page :</strong> le pont d'écart (volume, prix, change) s'additionne exactement à tous les niveaux, la prévision de base applique au second semestre le rythme du premier par produit et par pays, et les six leviers s'appliquent dans un ordre fixe pour que leurs effets s'additionnent dans le pont d'atterrissage.
+        </li>
+        <li data-en="&lt;strong&gt;Readable at a glance:&lt;/strong&gt; solid for actual or favourable, hatched for unfavourable, outline for budget, dashed for forecast; help that appears when it is useful.">
+          <strong>Lisible d'un coup d'œil :</strong> plein pour le réel ou le favorable, hachuré pour le défavorable, contour pour le budget, tireté pour la prévision ; une aide qui apparaît quand elle sert.
+        </li>
+      </ul>
+      <ul class="tag-list" style="margin-top: var(--space-4);">
+        <li class="tag">Pigment</li><li class="tag">Pigment Frames</li><li class="tag">Modeler Agent</li><li class="tag">EPM</li><li class="tag" data-en="FP&amp;A">FP&amp;A</li><li class="tag">Claude</li>
+      </ul>
+        </div>
+      </details>
+    </section>
+
+    <div class="separator"></div>
+
+    <section class="content-section">
+      <h2 data-en="Key takeaways">Ce que j'en retiens</h2>
+      <ul>
+        <li data-en="&lt;strong&gt;Answer one question:&lt;/strong&gt; &quot;where will 2026 land?&quot; gave every view its role. A planning tool helps decide, it does not just report.">
+          <strong>Répondre à une question :</strong> « où 2026 va-t-elle atterrir ? » a donné son rôle à chaque vue. Un outil de pilotage aide à décider, il ne se contente pas de constater.
+        </li>
+        <li data-en="&lt;strong&gt;Look for the driver before the total:&lt;/strong&gt; the gap looked like a volume problem; split into volume, price and FX, it was a discount problem, hidden by exchange rates.">
+          <strong>Chercher la cause avant le total :</strong> l'écart semblait venir des volumes ; décomposé en volume, prix et change, c'était une affaire de remise, masquée par le change.
+        </li>
+        <li data-en="&lt;strong&gt;A new tool, the same discipline:&lt;/strong&gt; I had never used Pigment. Control values at every step made it possible to build with an AI agent without losing trust in the figures.">
+          <strong>Un outil nouveau, la même discipline :</strong> je n'avais jamais utilisé Pigment. Des valeurs de contrôle à chaque étape ont permis de construire avec un agent IA sans perdre confiance dans les chiffres.
+        </li>
+      </ul>
+      <p class="embed-note" data-en="Lumina and its data are fictional, provided by Pigment for the competition. The Frame lives in a Pigment trial workspace and is not publicly accessible.">Lumina et ses données sont fictives, fournies par Pigment pour le concours. La Frame vit dans un espace d'essai Pigment et n'est pas accessible publiquement.</p>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-links">
+          <a href="mailto:lyderickhenry@hotmail.fr">lyderickhenry@hotmail.fr</a>
+          <a href="https://www.linkedin.com/in/lyderickhenry/" target="_blank" rel="noopener">linkedin.com/in/lyderickhenry</a>
+          <a href="cv.html">CV</a>
+        </div>
+        <p class="footer-meta">© <span id="year"></span> · Lydérick Henry · Lille, FR</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    window.SLIDER_CAPTIONS = [
+      { title: "Home", text: "Le verdict dès l'ouverture : au rythme actuel, 2026 atterrit à 486,6 M USD, 0,4 % sous le budget. Six cartes, une par question du directeur financier." },
+      { title: "History", text: "Ce que 2024 et 2025 apprennent avant de planifier : saisons, croissance, lancements et canaux. Ici, le flux du chiffre d'affaires de l'usine au client." },
+      { title: "Actual vs Budget", text: "Pourquoi on est loin du budget : volume +0,3, prix −4,1, change +3,2 M USD au premier semestre 2026. Les hachures marquent le défavorable." },
+      { title: "What-if", text: "Six leviers pour juillet-décembre. Ramener la remise de 7,8 % à 4,4 % fait atterrir l'année à 497,0 M USD, 8,8 M au-dessus du budget." },
+      { title: "Year-End Landing", text: "Où atterrit le plan, son écart au budget et à la prévision de base, mois par mois, avec la plage testée par les scénarios." },
+      { title: "Comparer les scénarios", text: "Les scénarios côte à côte, levier par levier : on voit d'où vient chaque million avant de choisir son plan." }
+    ];
+
+    window.SLIDER_CAPTIONS_EN = [
+      { title: "Home", text: "The verdict on opening: at today's pace, 2026 lands at USD 486.6M, 0.4% under budget. Six cards, one per CFO question." },
+      { title: "History", text: "What 2024 and 2025 teach before planning: seasons, growth, launches and channels. Here, revenue flowing from factory to customer." },
+      { title: "Actual vs Budget", text: "Why we are off budget: volume +0.3, price -4.1, FX +3.2 USD M in the first half of 2026. Hatching marks the unfavourable." },
+      { title: "What-if", text: "Six levers for July-December. Bringing the discount from 7.8% down to 4.4% lands the year at USD 497.0M, 8.8M over budget." },
+      { title: "Year-End Landing", text: "Where the plan lands, its gap to budget and to the baseline, month by month, with the range tested by the scenarios." },
+      { title: "Compare scenarios", text: "Scenarios side by side, lever by lever: see where each million comes from before choosing a plan." }
+    ];
+  </script>
+</body>
+</html>

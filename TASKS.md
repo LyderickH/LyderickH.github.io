@@ -134,3 +134,17 @@ Critère de fin : accueil et À propos affichés dans Chromium (1366 et 390 px, 
 - [x] Accueil : TruKoda en projet phare (badge « Hackathon · 3e place »)
 - [x] Accueil : projet 8 en tête des « Autres projets », Suivi bancaire (projet 2) retiré de l'accueil (reste dans la liste)
 - [x] À propos : paragraphe sur la 3e place et TruKoda dans « Mon parcours », lien vers le projet
+
+# Projet 12 : Lumina 2026 Planner (Battle of the Frames, Pigment)
+
+Critère de fin : `projet12.html`, `projets.html`, `index.html` affichés dans Chromium (1366 et 390 px, FR et EN) sans erreur JS, sans fichier manquant ni défilement horizontal ; compteur à 12 ; poussé sur `claude/eager-sagan-oxtev1`.
+
+- [x] `projet12.html` : chapô, vidéo de démo (1 min 22, chargée au clic), chiffres clés, constat « le prix, pas le volume », diaporama de 6 vues, ce que j'ai construit, méthode repliée, enseignements, FR et EN
+- [x] Images `projets/projet12/` tirées de la vidéo (WebP, barre de sous-titre retirée) + capture What-if fournie ; couverture 1280 px ; `demo.mp4` (8,8 Mo)
+- [x] `projets.html` (carte en tête, « Douze réalisations », 12 projets), `index.html` (« Voir les 12 projets »), `js/i18n.js`, `js/site-nav.js` (projet suivant), `sync-nav.js`, `PRODUCT.md`
+- [x] Vérification Chromium : 16 chargements, 0 erreur JS, 0 fichier manquant, 0 débordement
+
+## À décider
+- [ ] Résultat du concours annoncé le 10 décembre 2026 : mettre à jour le chapô, la carte et éventuellement le CV et l'accueil (projet phare)
+- [ ] Ajouter le lien du post LinkedIn #BattleOfTheFrames sur la page projet
+- [ ] Filtre « Python et IA » utilisé faute de famille EPM / Pigment sur la page projets

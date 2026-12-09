@@ -14,6 +14,7 @@
     "Autres projets": "Other Projects",
     "Voir les 9 projets →": "View all 9 projects →",
     "Voir les 11 projets →": "View all 11 projects →",
+    "Voir les 12 projets →": "View all 12 projects →",
     "Tous les projets": "All projects",
     "Grille": "Grid",
     "Ligne": "List",
@@ -45,6 +46,7 @@
     // Projets Page
     "Neuf réalisations en business intelligence, automatisation et ingénierie de données. Filtrez par famille d'outils.": "Nine projects in business intelligence, automation, and data engineering. Filter by tech stack.",
     "Onze réalisations en business intelligence, automatisation et ingénierie de données. Filtrez par famille d'outils.": "Eleven projects in business intelligence, automation, and data engineering. Filter by tech stack.",
+    "Douze réalisations en business intelligence, automatisation et ingénierie de données. Filtrez par famille d'outils.": "Twelve projects in business intelligence, automation, and data engineering. Filter by tech stack.",
     "Aucun projet ne correspond à votre recherche": "No projects match your search query",
     "Essayez un autre mot-clé ou réinitialisez les filtres.": "Try another keyword or reset active filters.",
     "Tous": "All",

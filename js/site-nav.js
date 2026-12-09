@@ -174,6 +174,7 @@
      L'ordre et les titres reprennent ceux de projets.html : en ajoutant un
      projet là-bas, l'ajouter aussi dans PROJECTS. */
   var PROJECTS = [
+    { page: 'projet12', fr: "Lumina 2026 Planner : où l'année va-t-elle atterrir ?", en: 'Lumina 2026 Planner: Where Will the Year Land?' },
     { page: 'projet11', fr: 'TruKoda : contrer la fraude au virement', en: 'TruKoda: Stopping Transfer Fraud' },
     { page: 'projet8',  fr: 'Power BI - Analyse Accidents et Assurance', en: 'Power BI - Road Accident & Insurance Analysis' },
     { page: 'projet9',  fr: 'Power BI × Claude', en: 'Power BI × Claude' },
