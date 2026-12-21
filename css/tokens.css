@@ -1,6 +1,6 @@
 /* ==========================================================================
    tokens.css - source de vérité unique de la direction artistique
-   Registre : flat, neutre, coins carrés.
+   Registre : journal économique. Filets, empattements, coins droits.
    Changer une valeur ici repeint tout le site.
    ========================================================================== */
 
@@ -10,48 +10,65 @@
   /* ── Couleur - mode clair (mode principal) ───────────────────────────── */
   --bg: #FFFFFF;
   --surface: #FFFFFF;
-  --bg-muted: #F0F4F7;
-  --bg-inset: #F4F7F9;
+  --bg-muted: #EFF3F1;
+  --bg-inset: #F5F8F6;
 
-  --ink: #1A232C;
-  --ink-soft: #455A64;
-  --ink-faint: #5C6F7C;
+  --ink: #111111;
+  --ink-soft: #3F4744;
+  --ink-faint: #5F6A65;
 
-  --accent: #0F65C0;
-  --accent-hover: #0B4F99;
-  --accent-soft: rgba(15, 101, 192, 0.08);
+  --accent: #0B5D45;          /* ce qui se clique */
+  --accent-hover: #084534;
+  --accent-soft: rgba(11, 93, 69, 0.08);
   --accent-contrast: #FFFFFF; /* texte posé sur --accent */
-  --accent-warm: #A25C06;     /* accent secondaire, usage ponctuel ; 5,2:1 sur blanc, 4,7:1 sur --bg-muted */
+  --accent-warm: #8A5A0B;     /* laiton : seconde couleur des graphiques, mentions */
+  --cat: #0B5D45;             /* catégories et distinctions */
+  --hl: #BFE5D6;              /* surligneur */
 
-  --rule: #D9E2E8;
-  --rule-strong: #B8C7D1;
+  --rule: #D5DBD8;
+  --rule-strong: #BCC5C1;
+  --rule-heavy: #111111;      /* filet qui ouvre une section */
+  --btn-rule: #111111;
+
+  --shot-bg: #FFFFFF;
+  --portrait-bg: #FFFFFF;
+  --portrait-rule: var(--rule-strong);
+
+  /* Profil, recherche et fin de page : des filets en clair, des aplats en
+     sombre. Seuls ces jetons changent, les règles sont communes. */
+  --profil-bg: transparent;
+  --profil-pad: 0 0 0 36px;
+  --profil-pad-s: 0 0 24px;
+  --profil-rule: 1px solid var(--rule-strong);
+  --side-bg: transparent;
+  --side-pad: 0;
+  --side-pad-left: 36px;
+  --side-gap: 36px;
+  --side-rule: 1px solid var(--rule-strong);
+  --end-pad: 24px 0 0;
+  --end-rule: 4px solid var(--rule-heavy);
 
   --shadow-sm: 0 1px 3px rgba(43, 56, 70, 0.08);
   --shadow-md: 0 4px 14px rgba(43, 56, 70, 0.10), 0 1px 3px rgba(43, 56, 70, 0.08);
 
-  /* ── Mise en évidence ──────────────────────────────────────────────── */
-  /* Deux couleurs, deux rôles : le bleu porte l'action et les aplats,
-     l'orange (--accent-warm) signale ce qui compte - catégorie d'un projet,
-     page courante, mot-clé souligné, étiquette d'un encadré. */
-
   /* ── Typographie ─────────────────────────────────────────────────────── */
-  /* Archivo (grotesque un peu serrée, registre presse économique) porte les
-     titres ; Source Sans 3 le texte courant. Le mono est réservé au code. */
-  --font-display: 'Archivo', 'Arial Narrow', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  /* Source Serif 4 porte les titres, Source Sans 3 le texte courant.
+     Le mono est réservé au code. */
+  --font-display: 'Source Serif 4', Georgia, 'Times New Roman', serif;
   --font-body: 'Source Sans 3', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
 
   /* Échelle fixe (px), alignée sur h1/h2/h3/body/small */
-  --step--1: 13px;
-  --step-0: 16px;
-  --step-1: 16.5px;
-  --step-2: 18px;
-  --step-3: 23px;
-  --step-4: 30px;
-  --step-5: clamp(2.5rem, 5.4vw, 3.75rem);
+  --step--1: 15px;
+  --step-0: 17px;
+  --step-1: 18px;
+  --step-2: 20px;
+  --step-3: 24px;
+  --step-4: 34px;
+  --step-5: clamp(2.3rem, 5vw, 4rem);
 
   /* Étiquettes de métadonnées : petites, grasses, en casse normale */
-  --label-size: 0.85rem;
+  --label-size: 0.95rem;
   --label-tracking: 0;
 
   --leading-tight: 1.1;
@@ -68,15 +85,16 @@
   --space-7: 24px;
   --space-8: 36px;
   --space-9: 56px;
+  --col-gap: 48px;           /* entre deux colonnes de projets */
 
   /* ── Formes & mesures ────────────────────────────────────────────────── */
-  /* Coins presque droits : un seul rayon discret, jamais de pilule */
-  --radius-sm: 2px;
-  --radius: 3px;
-  --radius-lg: 4px;
+  /* Coins droits partout */
+  --radius-sm: 0;
+  --radius: 0;
+  --radius-lg: 0;
 
   --measure: 64ch;            /* longueur de ligne confortable */
-  --container: 1120px;
+  --container: 1240px;
   --nav-height: 64px;
 
   --transition: 160ms cubic-bezier(0.4, 0, 0.2, 1);
@@ -86,24 +104,44 @@
 [data-theme="dark"] {
   color-scheme: dark;
 
-  --bg: #12181D;
-  --surface: #1A2128;
-  --bg-muted: #212A32;
-  --bg-inset: #1D242B;
+  /* Trois paliers de fond, trois niveaux de texte */
+  --bg: #161C1B;
+  --surface: #1B2221;
+  --bg-muted: #1F2726;
+  --bg-inset: #1B2221;
 
-  --ink: #EDF1F3;
-  --ink-soft: #A9BAC4;
-  --ink-faint: #7E93A0;
+  --ink: #F0F3F1;
+  --ink-soft: #BDC7C2;
+  --ink-faint: #95A29C;
 
-  /* Le bleu primaire ne tient pas le contraste sur fond sombre : version éclaircie */
-  --accent: #5CA9E8;
-  --accent-hover: #7DBBEE;
-  --accent-soft: rgba(92, 169, 232, 0.14);
-  --accent-contrast: #0B1620;
-  --accent-warm: #E8A03D;
+  --accent: #93CFB4;
+  --accent-hover: #ABDCC6;
+  --accent-soft: rgba(147, 207, 180, 0.12);
+  --accent-contrast: #10211A;
+  --accent-warm: #D9B679;
+  --cat: #D9B679;
+  --hl: #2F5D4B;
 
-  --rule: #2A343C;
-  --rule-strong: #3B4750;
+  --rule: #2C3633;
+  --rule-strong: #3B4743;
+  --rule-heavy: #71807A;
+  --btn-rule: #71807A;
+
+  --shot-bg: #DBE1DE;
+  --portrait-bg: linear-gradient(160deg, #6C877B, #435A51);
+  --portrait-rule: transparent;
+
+  --profil-bg: var(--bg-muted);
+  --profil-pad: 24px;
+  --profil-pad-s: 16px;
+  --profil-rule: 0;
+  --side-bg: var(--bg-muted);
+  --side-pad: 28px;
+  --side-pad-left: 28px;
+  --side-gap: 24px;
+  --side-rule: 0;
+  --end-pad: clamp(24px, 4vw, 40px);
+  --end-rule: 0;
 
   --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4);
   --shadow-md: 0 2px 6px rgba(0, 0, 0, 0.35), 0 10px 30px rgba(0, 0, 0, 0.28);

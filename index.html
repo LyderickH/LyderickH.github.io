@@ -9,7 +9,7 @@
   <link rel="icon" href="favicon.png" type="image/png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=Source+Sans+3:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700;8..60,900&family=Source+Sans+3:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <script>
     (function () {
       var saved = localStorage.getItem('theme');
@@ -22,51 +22,42 @@
   <script src="js/site-nav.js" defer></script>
   <script src="js/i18n.js" defer></script>
 </head>
-<body data-en-doctitle="Lydérick Henry - Data &amp; Finance">
+<body class="home" data-en-doctitle="Lydérick Henry - Data &amp; Finance">
 
   <a class="skip-link" href="#contenu">Aller au contenu</a>
 
-
-          <nav class="site-nav"></nav>
-
-  <header class="hero">
-    <div class="container">
-      <div class="hero-inner">
-        <div>
-          <h1 class="hero-name">Lydérick Henry</h1>
-          <p class="hero-role" data-en="FAAS consultant at &lt;strong&gt;EY&lt;/strong&gt;, Lille · open to conversations">Consultant FAAS chez <strong>EY</strong>, à Lille · ouvert aux échanges</p>
-          <p class="hero-lead" data-i18n="home.lead" data-en="I combine &lt;span class=&quot;hl&quot;&gt;accounting with data&lt;/span&gt; to create insight. Automation is where I add value.">J'allie <span class="hl">la comptabilité à la data</span> pour créer des insights. L'automatisation, ma valeur ajoutée.</p>
-          <div class="hero-actions">
-            <a href="#projets" class="btn btn-primary" data-i18n="home.cta_projects" data-en="View the projects">Voir les projets</a>
-            <a href="cv.html" class="btn" data-i18n="home.cta_cv" data-en="View the resume">Consulter le CV</a>
-          </div>
-        </div>
-        <img src="Photo%20professionnel.webp" alt="Portrait de Lydérick Henry" data-en-alt="Portrait of Lydérick Henry" class="hero-portrait" width="136" height="170">
-      </div>
-    </div>
+  <header class="masthead container">
+    <h1>Lydérick Henry</h1>
   </header>
+
+  <nav class="site-nav"></nav>
 
   <main id="contenu">
 
-    <section class="section" id="projets">
-      <div class="container">
-        <div class="section-head">
-          <h2 class="section-title" data-en="Featured project">Projet phare</h2>
-        </div>
-
+    <div class="container une" id="projets">
+      <section class="une-article">
+        <h2 class="une-label" data-en="Featured project">Projet phare</h2>
         <a href="projet11.html" class="featured">
+          <h3 class="featured-title" data-en="TruKoda: is that really your supplier on the phone?">TruKoda : est-ce vraiment votre fournisseur au téléphone ?</h3>
+          <span class="badge" data-en="Hackathon · 3rd place">Hackathon · 3e place</span>
           <div class="featured-media">
             <img src="projets/projet11/cover.webp" alt="Diapositive de la finale TruKoda : un doute ? Rappelez, demandez le code" data-en-alt="TruKoda final slide: in doubt? Call back and ask for the code" width="1280" height="800" fetchpriority="high">
           </div>
-          <div>
-            <span class="badge" data-en="Hackathon · 3rd place">Hackathon · 3e place</span>
-            <h3 class="featured-title" data-en="TruKoda: is that really your supplier on the phone?">TruKoda : est-ce vraiment votre fournisseur au téléphone ?</h3>
-            <p class="featured-desc" data-en="3rd place at the Vibe Coding Arena II (EuraTechnologies, Lille). Team captain and sole developer, I built and deployed in one weekend, with Claude Code, an application against transfer fraud: before a sensitive payment, the person you call back gives a code that changes every 5 minutes.">3e place à la Vibe Coding Arena II (EuraTechnologies, Lille). Capitaine et seul développeur, j'ai construit et mis en ligne en un week-end, avec Claude Code, une application contre la fraude au virement : avant un paiement sensible, la personne rappelée donne un code qui change toutes les 5 minutes.</p>
-            <div class="featured-foot"><span class="side-link" data-en="View the project →">Voir le projet →</span></div>
-          </div>
+          <p class="featured-desc" data-en="3rd place at the Vibe Coding Arena II (EuraTechnologies, Lille). Team captain and sole developer, I built and deployed in one weekend, with Claude Code, an application against transfer fraud: before a sensitive payment, the person you call back gives a code that changes every 5 minutes.">3e place à la Vibe Coding Arena II (EuraTechnologies, Lille). Capitaine et seul développeur, j'ai construit et mis en ligne en un week-end, avec Claude Code, une application contre la fraude au virement : avant un paiement sensible, la personne rappelée donne un code qui change toutes les 5 minutes.</p>
+          <div class="featured-foot"><span class="side-link" data-en="View the project →">Voir le projet →</span></div>
         </a>
-      </div>
-    </section>
+      </section>
+
+      <section class="une-profil" aria-label="Profil" data-en-aria-label="Profile">
+        <div class="portrait"><img src="portrait-detoure.webp" alt="Portrait de Lydérick Henry" data-en-alt="Portrait of Lydérick Henry" width="800" height="794"></div>
+        <p class="hero-role" data-en="FAAS consultant at &lt;strong&gt;EY&lt;/strong&gt;, Lille · open to conversations">Consultant FAAS chez <strong>EY</strong>, à Lille · ouvert aux échanges</p>
+        <p class="hero-lead" data-i18n="home.lead" data-en="I combine &lt;span class=&quot;hl&quot;&gt;accounting with data&lt;/span&gt; to create insight. Automation is where I add value.">J'allie <span class="hl">la comptabilité à la data</span> pour créer des insights. L'automatisation, ma valeur ajoutée.</p>
+        <div class="hero-actions">
+            <a href="#projets" class="btn btn-primary" data-i18n="home.cta_projects" data-en="View the projects">Voir les projets</a>
+            <a href="cv.html" class="btn" data-i18n="home.cta_cv" data-en="View the resume">Consulter le CV</a>
+          </div>
+      </section>
+    </div>
 
     <section class="section">
       <div class="container">
@@ -77,7 +68,7 @@
           </a>
         </div>
 
-        <div class="work-list work-list--plain">
+        <div class="work-list work-list--rules">
 
           <a href="projet8.html" class="work-item">
             <div class="work-media">
@@ -85,8 +76,8 @@
             </div>
             <div>
               <span class="work-index" data-en="Recruitment test · Power BI">Test de recrutement · Power BI</span>
-              <h3 class="work-title" data-en="Road accidents: which profiles cost the insurer most?">Accidents de la route : quels profils coûtent le plus à l'assureur ?</h3>
-              <p class="work-desc" data-en="A fictitious client brief: a Power BI dashboard crossing driver age, vehicle type and accident severity (BAAC 2021) to inform motor insurance pricing.">Commande client fictive : un dashboard Power BI qui croise l'âge du conducteur, le type de véhicule et la gravité des accidents (BAAC 2021) pour orienter la tarification.</p>
+              <h3 class="work-title" data-en="Road accidents: which profiles cost the insurer most?">Accidents de la route : quels profils coûtent le plus à l'assureur ?</h3>
+              <p class="work-desc" data-en="A fictitious client brief: a Power BI dashboard crossing driver age, vehicle type and accident severity (BAAC 2021) to inform motor insurance pricing.">Commande client fictive : un dashboard Power BI qui croise l'âge du conducteur, le type de véhicule et la gravité des accidents (BAAC 2021) pour orienter la tarification.</p>
             </div>
           </a>
 
@@ -97,7 +88,7 @@
             <div>
               <span class="work-index" data-en="Management control · Power BI and AI">Contrôle de gestion · Power BI et IA</span>
               <h3 class="work-title" data-en="Power BI × Claude">Power BI × Claude</h3>
-              <p class="work-desc" data-en="Track actuals against budget, department by department, with an automatic comment on overruns: a Power BI report built by an agentic AI.">Suivre le réel face au budget, service par service, avec un commentaire automatique des dérives : un rapport Power BI construit par une IA agentique.</p>
+              <p class="work-desc" data-en="Track actuals against budget, department by department, with an automatic comment on overruns: a Power BI report built by an agentic AI.">Suivre le réel face au budget, service par service, avec un commentaire automatique des dérives : un rapport Power BI construit par une IA agentique.</p>
             </div>
           </a>
 
@@ -108,7 +99,7 @@
             <div>
               <span class="work-index" data-en="Financial analysis · Excel">Analyse financière · Excel</span>
               <h3 class="work-title" data-en="Excel - Financial Statements, Cash Flow &amp; Ratios">Excel - SIG, CAF et ratios</h3>
-              <p class="work-desc" data-en="Read a company's financial health over three years: restated income statement, operating cash flow and ratios computed automatically.">Lire la santé financière d'une entreprise sur trois exercices : soldes intermédiaires de gestion, CAF et ratios calculés automatiquement.</p>
+              <p class="work-desc" data-en="Read a company's financial health over three years: restated income statement, operating cash flow and ratios computed automatically.">Lire la santé financière d'une entreprise sur trois exercices : soldes intermédiaires de gestion, CAF et ratios calculés automatiquement.</p>
             </div>
           </a>
 
@@ -122,11 +113,11 @@
           <h2 class="section-title" data-en="Research and demos">Recherche et démos</h2>
         </div>
 
-        <div class="side-grid side-grid--plain">
+        <div class="side-grid">
           <a href="memoire.html" class="side-card">
             <div>
               <h3 data-en="Master's thesis - generative AI in audit">Mémoire M2 - IA générative en audit</h3>
-              <p data-en="How auditors perceive and use generative AI: a survey of 67 auditors, statistical tests and sourced findings.">Comment les auditeurs perçoivent et utilisent l'IA générative : enquête auprès de 67 auditeurs, tests statistiques et résultats sourcés.</p>
+              <p data-en="How auditors perceive and use generative AI: a survey of 67 auditors, statistical tests and sourced findings.">Comment les auditeurs perçoivent et utilisent l'IA générative : enquête auprès de 67 auditeurs, tests statistiques et résultats sourcés.</p>
               <span class="side-link" data-en="Read the thesis →">Lire le mémoire →</span>
             </div>
           </a>
@@ -134,7 +125,7 @@
           <a href="explorateur.html" class="side-card">
             <div>
               <h3 data-en="Open data explorer">Explorateur open data</h3>
-              <p data-en="Checking that French open data is actually usable: guided search and visualisations over the data.gouv.fr datasets.">Vérifier que l'open data français est exploitable : recherche guidée et visualisations sur les jeux de données de data.gouv.fr.</p>
+              <p data-en="Checking that French open data is actually usable: guided search and visualisations over the data.gouv.fr datasets.">Vérifier que l'open data français est exploitable : recherche guidée et visualisations sur les jeux de données de data.gouv.fr.</p>
               <span class="side-link" data-en="Explore the tool →">Découvrir l'outil →</span>
             </div>
           </a>

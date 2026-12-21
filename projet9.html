@@ -7,7 +7,7 @@
   <link rel="icon" href="favicon.png" type="image/png" />
     <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=Source+Sans+3:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700;8..60,900&family=Source+Sans+3:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <script>
     (function () {
       var saved = localStorage.getItem('theme');
@@ -215,19 +215,19 @@
 
     <section class="content-section">
       <h2 data-en="The idea">L'idée du projet</h2>
-      <p class="p9-lead" data-en="How far can an agentic AI build a real Power BI report almost without me: assemble the model, the layout, the theme, and check its own rendering inside Power BI Desktop?">Jusqu'où une IA agentique peut-elle construire un vrai rapport Power BI presque sans moi : monter le modèle, la mise en page, le thème, et vérifier elle-même le rendu dans Power BI Desktop ?</p>
-      <p data-en="I handed the task to Claude (through Claude Code) and stayed the supervisor: I write the brief, I unblock the manual steps, the agent does the rest.">J'ai confié la tâche à Claude (via Claude Code) en restant superviseur : je donne le brief, je débloque les actions manuelles, l'agent fait le reste.</p>
+      <p class="p9-lead" data-en="How far can an agentic AI build a real Power BI report almost without me: assemble the model, the layout, the theme, and check its own rendering inside Power BI Desktop?">Jusqu'où une IA agentique peut-elle construire un vrai rapport Power BI presque sans moi : monter le modèle, la mise en page, le thème, et vérifier elle-même le rendu dans Power BI Desktop ?</p>
+      <p data-en="I handed the task to Claude (through Claude Code) and stayed the supervisor: I write the brief, I unblock the manual steps, the agent does the rest.">J'ai confié la tâche à Claude (via Claude Code) en restant superviseur : je donne le brief, je débloque les actions manuelles, l'agent fait le reste.</p>
 
       <div class="p9-phase">
         <div class="p9-phase-card">
           <span class="p9-badge" data-en="Project 1 · warm-up">Projet 1 · rodage</span>
           <h3 data-en="A test dashboard">Un dashboard de test</h3>
-          <p data-en="Fictitious dataset (144 transactions). The real goal was not the dashboard: it was to &lt;strong&gt;have Claude write a guide&lt;/strong&gt; to its own mistakes, to frame what came next.">Jeu de données fictif (144 transactions). Le vrai objectif n'était pas le dashboard : c'était de <strong>faire écrire à Claude un guide</strong> de ses propres erreurs, pour cadrer la suite.</p>
+          <p data-en="Fictitious dataset (144 transactions). The real goal was not the dashboard: it was to &lt;strong&gt;have Claude write a guide&lt;/strong&gt; to its own mistakes, to frame what came next.">Jeu de données fictif (144 transactions). Le vrai objectif n'était pas le dashboard : c'était de <strong>faire écrire à Claude un guide</strong> de ses propres erreurs, pour cadrer la suite.</p>
         </div>
         <div class="p9-phase-card">
           <span class="p9-badge" data-en="Project 2 · the real one">Projet 2 · le vrai</span>
           <h3 data-en="Actual vs Budget tracking">Suivi Réel vs Budget</h3>
-          <p data-en="Reproduce a management matrix seen in training: actual vs budget by department, down to the cost category, with a colour alert and an &lt;strong&gt;automatic comment&lt;/strong&gt; on overruns.">Reproduire une matrice de pilotage vue en formation : Réel vs Budget par service, jusqu'à la nature de charge, avec alerte colorée et un <strong>commentaire automatique</strong> des dépassements.</p>
+          <p data-en="Reproduce a management matrix seen in training: actual vs budget by department, down to the cost category, with a colour alert and an &lt;strong&gt;automatic comment&lt;/strong&gt; on overruns.">Reproduire une matrice de pilotage vue en formation : Réel vs Budget par service, jusqu'à la nature de charge, avec alerte colorée et un <strong>commentaire automatique</strong> des dépassements.</p>
         </div>
       </div>
     </section>
@@ -236,7 +236,7 @@
       <details class="project-details">
         <summary><h2 class="project-details-title" data-en="The stack">La stack</h2></summary>
         <div class="project-details-body">
-      <p data-en="The principle: never guess the format of Power BI files. I lean on &lt;strong&gt;Microsoft's official tooling&lt;/strong&gt; (the &lt;span class=&quot;p9-code&quot;&gt;skills-for-fabric&lt;/span&gt; skills) to frame the agent, then plug in whichever MCP matches the layer I am targeting.">Le principe : ne jamais deviner le format des fichiers Power BI. Je m'appuie sur l'<strong>outillage officiel Microsoft</strong> (les skills <span class="p9-code">skills-for-fabric</span>) pour cadrer l'agent, puis je branche le MCP adapté à la couche visée.</p>
+      <p data-en="The principle: never guess the format of Power BI files. I lean on &lt;strong&gt;Microsoft's official tooling&lt;/strong&gt; (the &lt;span class=&quot;p9-code&quot;&gt;skills-for-fabric&lt;/span&gt; skills) to frame the agent, then plug in whichever MCP matches the layer I am targeting.">Le principe : ne jamais deviner le format des fichiers Power BI. Je m'appuie sur l'<strong>outillage officiel Microsoft</strong> (les skills <span class="p9-code">skills-for-fabric</span>) pour cadrer l'agent, puis je branche le MCP adapté à la couche visée.</p>
       <div class="p9-matrix-frame">
         <table class="p9-stack">
           <thead>
@@ -268,8 +268,8 @@
     </section>
 
     <section class="content-section">
-      <h2 data-en="The real project: Actual vs Budget">Le vrai projet : Suivi Réel vs Budget</h2>
-      <p data-en="No real data: everything is generated by a Python script. &lt;strong&gt;9 departments&lt;/strong&gt;, &lt;strong&gt;13 cost categories&lt;/strong&gt;, &lt;strong&gt;about 3,800 entries&lt;/strong&gt; over 17 months. In some months a supplier is deliberately over-weighted to trigger the comment column.">Aucune donnée réelle : tout est généré par un script Python. <strong>9 services</strong>, <strong>13 natures de charge</strong>, <strong>environ 3 800 écritures</strong> sur 17 mois. Sur certains mois, un fournisseur est volontairement mis en avant pour déclencher la colonne de commentaire.</p>
+      <h2 data-en="The real project: Actual vs Budget">Le vrai projet : Suivi Réel vs Budget</h2>
+      <p data-en="No real data: everything is generated by a Python script. &lt;strong&gt;9 departments&lt;/strong&gt;, &lt;strong&gt;13 cost categories&lt;/strong&gt;, &lt;strong&gt;about 3,800 entries&lt;/strong&gt; over 17 months. In some months a supplier is deliberately over-weighted to trigger the comment column.">Aucune donnée réelle : tout est généré par un script Python. <strong>9 services</strong>, <strong>13 natures de charge</strong>, <strong>environ 3 800 écritures</strong> sur 17 mois. Sur certains mois, un fournisseur est volontairement mis en avant pour déclencher la colonne de commentaire.</p>
 
       <div class="kpi-grid">
         <div class="kpi-card"><span class="kpi-value">8</span><span class="kpi-label" data-en="DAX measures">mesures DAX</span></div>
@@ -285,7 +285,7 @@
         <div class="p9-figcap" data-en="Model view of Power BI Desktop.">Vue Modèle de Power BI Desktop.</div>
       </div>
 
-      <p data-en="The most interesting part: a DAX measure that only appears at the finest level, and only past a given overrun threshold, naming the supplier responsible.">La partie la plus intéressante : une mesure DAX qui ne s'affiche qu'au niveau le plus fin, et seulement au-delà d'un certain seuil de dépassement, en indiquant le fournisseur responsable.</p>
+      <p data-en="The most interesting part: a DAX measure that only appears at the finest level, and only past a given overrun threshold, naming the supplier responsible.">La partie la plus intéressante : une mesure DAX qui ne s'affiche qu'au niveau le plus fin, et seulement au-delà d'un certain seuil de dépassement, en indiquant le fournisseur responsable.</p>
       <pre class="p9-dax"><span class="k">Analyse des dérives</span> =
     <span class="k">VAR</span> EstAuNiveauNature = ISINSCOPE(Ref_Comptes[NATURE_CHARGE])
     <span class="k">VAR</span> Ecart = [Écart %]
@@ -306,7 +306,7 @@
 
     <section class="content-section">
       <details class="project-details">
-        <summary><h2 class="project-details-title" data-en="What really cost time: the theme">Le point qui a vraiment coûté du temps : le thème</h2></summary>
+        <summary><h2 class="project-details-title" data-en="What really cost time: the theme">Le point qui a vraiment coûté du temps : le thème</h2></summary>
         <div class="project-details-body">
       <p data-en="The four KPI cards stayed &lt;strong&gt;empty&lt;/strong&gt;: the frame rendered, but neither figure nor label. The cause: the &lt;span class=&quot;p9-code&quot;&gt;theme.json&lt;/span&gt; file contained a &lt;span class=&quot;p9-code&quot;&gt;&quot;$id&quot;: &quot;default&quot;&lt;/span&gt; selector, valid in a &lt;em&gt;visual&lt;/em&gt; file but not in a &lt;em&gt;theme&lt;/em&gt; file. Power BI silently ignores the key, which breaks text rendering, and the official validator does not catch it.">Les 4 cartes KPI restaient <strong>vides</strong> : le cadre s'affichait, mais ni chiffre ni libellé. En cause : le fichier <span class="p9-code">theme.json</span> contenait un sélecteur <span class="p9-code">"$id": "default"</span>, valide dans un fichier de <em>visuel</em> mais pas dans un fichier de <em>thème</em>. Power BI ignore la clé sans rien signaler, ce qui casse l'affichage du texte, et le validateur officiel ne le détecte pas.</p>
       <div class="p9-callout">
