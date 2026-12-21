@@ -159,6 +159,22 @@ Critère de fin : 19 pages dans Chromium (1440 et 390 px, clair et sombre) sans 
 - [x] À propos, CV, Contact, Projets, pages projet, mémoire et explorateur
 - [x] Portrait détouré `portrait-detoure.webp` (À propos, CV, accueil)
 - [x] Comparaison automatique des textes et liens avant / après
-- [ ] Avis de deux juges (recruteur, métier) sur l'UX, l'UI et la lisibilité
+- [x] Avis de deux juges (recruteur, métier) sur l'UX, l'UI et la lisibilité
+
+Points faibles relevés, à corriger après accord de Lydérick :
+
+- [ ] Atelier mémoire sur téléphone : libellés des graphiques à une lettre par ligne ; filtres hors clavier ; « ton sélection », « Associe »
+- [ ] projet12 : scénario modifié à 507,5 M affiché sous le nom « Baseline » (486,6 M ailleurs), sans explication
+- [ ] projet12 : « Les lauréats sont annoncés le 10 décembre 2026 », date passée
+- [ ] CV : pas de vrai PDF, bouton en bas de page, CV A4 non adapté au téléphone et en français seulement
+- [ ] Accueil sur ordinateur : TruKoda passe avant la personne, boutons coupés à 900 px de haut
+- [ ] « FAAS » non expliqué et « ouvert aux échanges » ambigu
+- [ ] Projets : pas de filtre par métier ; « ITGC », « reporting » et « controle » sans résultat
+- [ ] projet8 : la question de l'accueil ne reçoit pas de réponse chiffrée
+- [ ] Projets 1, 2, 4, 5, 6, 7 : contexte, rôle et conclusion absents
+- [ ] Diaporamas sur téléphone : captures à 20 % de leur taille, flèches posées dessus
+- [ ] projet9 : alerte sur un écart de 45 €
+- [ ] projet3 : étiquette « VBA » sans macro sur la page ni dans le fichier
+- [ ] CV A4 : adresse complète et âge publics, doré peu lisible, couleurs différentes du site
 - [ ] `projets/memoire/explorateur_donnees_67_2.html` garde sa propre palette sombre (seule la barre suit le Journal)
 - [ ] Photo source en 400 × 400 px : une version plus grande serait plus nette
