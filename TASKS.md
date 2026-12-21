@@ -148,3 +148,17 @@ Critère de fin : `projet12.html`, `projets.html`, `index.html` affichés dans C
 - [ ] Résultat du concours annoncé le 10 décembre 2026 : mettre à jour le chapô, la carte et éventuellement le CV et l'accueil (projet phare)
 - [ ] Ajouter le lien du post LinkedIn #BattleOfTheFrames sur la page projet
 - [ ] Filtre « Python et IA » utilisé faute de famille EPM / Pigment sur la page projets
+
+# Refonte « Journal » (tout le site)
+
+Critère de fin : 19 pages dans Chromium (1440 et 390 px, clair et sombre) sans erreur JS ni défilement horizontal ; textes et liens identiques en FR et EN ; fusionné dans `main`.
+
+- [x] Maquettes de l'accueil, direction « Journal » retenue par Lydérick, nuances du mode sombre retravaillées
+- [x] Jetons (`css/tokens.css`) : Source Serif 4, vert bouteille, trois paliers de fond en sombre, laiton pour les catégories
+- [x] Accueil : nom en titre de journal, projet phare en article principal, profil en colonne
+- [x] À propos, CV, Contact, Projets, pages projet, mémoire et explorateur
+- [x] Portrait détouré `portrait-detoure.webp` (À propos, CV, accueil)
+- [x] Comparaison automatique des textes et liens avant / après
+- [ ] Avis de deux juges (recruteur, métier) sur l'UX, l'UI et la lisibilité
+- [ ] `projets/memoire/explorateur_donnees_67_2.html` garde sa propre palette sombre (seule la barre suit le Journal)
+- [ ] Photo source en 400 × 400 px : une version plus grande serait plus nette

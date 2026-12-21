@@ -33,8 +33,7 @@ body {
 }
 
 /* ── Titres ──────────────────────────────────────────────────────────────
-   Archivo porte tous les titres, en 600 : assez dense pour tenir la page
-   sans recourir à de très grandes tailles. */
+   Source Serif 4 porte tous les titres. */
 h1, h2, h3, h4, h5, h6 {
   font-family: var(--font-display);
   font-weight: 700;

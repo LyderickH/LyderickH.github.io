@@ -9,7 +9,7 @@
   <link rel="icon" href="favicon.png" type="image/png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=Source+Sans+3:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700;8..60,900&family=Source+Sans+3:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <script>
     (function () {
       var saved = localStorage.getItem('theme');
@@ -30,13 +30,13 @@
 
   <header class="page-header">
     <div class="container">
-      <div class="page-header-inner">
-        <div class="page-header-content">
+      <div class="with-portrait">
+        <div>
           <a href="index.html" class="back-link">← Accueil</a>
           <h1 data-en="About">À propos</h1>
           <p class="page-lead" data-en="My background, my method, and how I combine financial rigour with data engineering to automate and create value.">Mon parcours, ma démarche et comment j'allie la rigueur financière à l'ingénierie data pour automatiser et créer de la valeur.</p>
         </div>
-        <img src="Photo%20professionnel.webp" alt="Portrait de Lydérick Henry" data-en-alt="Portrait of Lydérick Henry" class="hero-portrait" width="128" height="128">
+        <div class="portrait"><img src="portrait-detoure.webp" alt="Portrait de Lydérick Henry" data-en-alt="Portrait of Lydérick Henry" width="800" height="794"></div>
       </div>
     </div>
   </header>
@@ -47,8 +47,8 @@
       <h2 data-en="My background">Mon parcours</h2>
       <div class="content-body">
         <p data-en="I came to data through accounting, not the other way round. Four years of work-study (accounting associate, then financial controller, then IT auditor at Forvis Mazars), during which I spent a lot of time doing by hand things that should never have been done by hand.">Je suis arrivé à la data par la comptabilité, pas l'inverse. Quatre ans d'alternance (collaborateur comptable, puis contrôleur de gestion, puis auditeur IT chez Forvis Mazars) pendant lesquels j'ai passé beaucoup de temps à faire à la main des choses qui n'auraient pas dû l'être.</p>
-        <p data-en="That is what pushed me towards Power BI, Python and SQL: less out of a taste for technology than out of irritation with repetitive tasks. It still shapes how I work: I first look for what can disappear.">C'est ce qui m'a poussé vers Power BI, Python et le SQL : moins par goût de la technique que par agacement devant les tâches répétitives. Ça oriente encore ma façon de travailler : je cherche d'abord ce qui peut disparaître.</p>
-        <p data-en="Since October 2026 I have been a FAAS consultant at EY in Lille, supporting finance departments on accounting, reporting and EPM tools.">Depuis octobre 2026, je suis consultant FAAS chez EY à Lille : j'accompagne les directions financières sur leurs sujets comptables, de reporting et d'outils EPM.</p>
+        <p data-en="That is what pushed me towards Power BI, Python and SQL: less out of a taste for technology than out of irritation with repetitive tasks. It still shapes how I work: I first look for what can disappear.">C'est ce qui m'a poussé vers Power BI, Python et le SQL : moins par goût de la technique que par agacement devant les tâches répétitives. Ça oriente encore ma façon de travailler : je cherche d'abord ce qui peut disparaître.</p>
+        <p data-en="Since October 2026 I have been a FAAS consultant at EY in Lille, supporting finance departments on accounting, reporting and EPM tools.">Depuis octobre 2026, je suis consultant FAAS chez EY à Lille : j'accompagne les directions financières sur leurs sujets comptables, de reporting et d'outils EPM.</p>
         <p data-en="In December 2026, my team finished &lt;strong&gt;3rd at the Vibe Coding Arena II&lt;/strong&gt;, a hackathon at EuraTechnologies in Lille. As captain and sole developer, I built and deployed &lt;a href=&quot;projet11.html&quot;&gt;TruKoda&lt;/a&gt; in one weekend with Claude Code: an application against transfer fraud. The idea came straight from finance and audit: before paying, check that the person on the phone really is who they claim to be.">En décembre 2026, mon équipe a terminé <strong>3e de la Vibe Coding Arena II</strong>, un hackathon à EuraTechnologies (Lille). Capitaine et seul développeur, j'ai construit et mis en ligne <a href="projet11.html">TruKoda</a> en un week-end avec Claude Code : une application contre la fraude au virement. L'idée vient directement de la finance et de l'audit : avant de payer, vérifier que la personne au téléphone est bien celle qu'elle prétend être.</p>
       </div>
     </section>
@@ -59,7 +59,7 @@
         <div class="methode">
           <div class="methode-bloc">
             <h3 data-en="Understand the business first">Comprendre le métier d'abord</h3>
-            <p data-en="A badly defined indicator produces a useless dashboard, however good it looks. I start by understanding how the figure is built and which decision it serves: that is where the accounting training pays off.">Un indicateur mal défini produit un dashboard inutile, si beau soit-il. Je commence par comprendre comment le chiffre est construit et à quelle décision il sert : c'est là que la formation comptable paie.</p>
+            <p data-en="A badly defined indicator produces a useless dashboard, however good it looks. I start by understanding how the figure is built and which decision it serves: that is where the accounting training pays off.">Un indicateur mal défini produit un dashboard inutile, si beau soit-il. Je commence par comprendre comment le chiffre est construit et à quelle décision il sert : c'est là que la formation comptable paie.</p>
           </div>
           <div class="methode-bloc">
             <h3 data-en="Automate the refresh">Automatiser la reprise</h3>
@@ -67,7 +67,7 @@
           </div>
           <div class="methode-bloc">
             <h3 data-en="Check before delivering">Vérifier avant de livrer</h3>
-            <p data-en="An audit reflex: I reconcile totals, test edge cases and document what remains fragile. A deliverable whose variances I cannot explain is not finished.">Réflexe d'audit : je recoupe les totaux, je teste les cas limites, je documente ce qui reste fragile. Un livrable dont je ne peux pas expliquer les écarts n'est pas fini.</p>
+            <p data-en="An audit reflex: I reconcile totals, test edge cases and document what remains fragile. A deliverable whose variances I cannot explain is not finished.">Réflexe d'audit : je recoupe les totaux, je teste les cas limites, je documente ce qui reste fragile. Un livrable dont je ne peux pas expliquer les écarts n'est pas fini.</p>
           </div>
         </div>
       </div>
@@ -76,7 +76,7 @@
     <section class="content-section content-section--split">
       <h2 data-en="Get in touch">Échanger</h2>
       <div class="content-body">
-        <p data-en="In my current role, I remain open to conversations about data applied to finance: reporting automation, internal control, performance management tools. The simplest way is to write to me.">En poste, je reste ouvert aux échanges sur la data appliquée à la finance : automatisation du reporting, contrôle interne, outils de pilotage. Le plus simple est de m'écrire.</p>
+        <p data-en="In my current role, I remain open to conversations about data applied to finance: reporting automation, internal control, performance management tools. The simplest way is to write to me.">En poste, je reste ouvert aux échanges sur la data appliquée à la finance : automatisation du reporting, contrôle interne, outils de pilotage. Le plus simple est de m'écrire.</p>
         <div class="hero-actions" style="margin-top:1.5rem; display:flex; gap:1rem; flex-wrap:wrap;">
           <a href="contact.html" class="btn btn-primary" data-en="Contact me →">Me contacter →</a>
           <a href="cv.html" class="btn" data-en="View the resume">Consulter le CV</a>

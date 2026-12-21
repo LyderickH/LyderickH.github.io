@@ -9,7 +9,7 @@
   <link rel="icon" href="favicon.png" type="image/png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=Source+Sans+3:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700;8..60,900&family=Source+Sans+3:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <script>
     (function () {
       var saved = localStorage.getItem('theme');
@@ -23,37 +23,11 @@
   <style>
     /* ── Propre au CV ─────────────────────────────────────────────────── */
 
-    .cv-hero {
-      padding-block: var(--space-8) var(--space-7);
-      border-bottom: 1px solid var(--rule);
-    }
-
-    .cv-hero-inner {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: var(--space-5);
-      align-items: start;
-    }
-
-    .cv-photo {
-      width: 88px;
-      height: 88px;
-      object-fit: cover;
-      border: 1px solid var(--rule);
-      border-radius: var(--radius-lg);
-      filter: grayscale(1);
-    }
-
-    .cv-name {
-      font-size: var(--step-4);
-      margin-bottom: var(--space-3);
-    }
-
     .cv-subtitle {
       font-family: var(--font-body);
-      font-size: var(--label-size);
-      font-weight: 500;
-      color: var(--accent);
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--cat);
       margin-bottom: var(--space-5);
     }
 
@@ -68,7 +42,7 @@
       flex-wrap: wrap;
       gap: var(--space-2) var(--space-5);
       font-family: var(--font-body);
-      font-size: var(--step--1);
+      font-size: 1rem;
       color: var(--ink-soft);
     }
 
@@ -76,48 +50,46 @@
     .cv-meta a:hover { text-decoration: underline; }
     .meta-label { color: var(--ink-faint); }
 
-    @media (min-width: 641px) {
-      .cv-hero-inner { grid-template-columns: auto minmax(0, 1fr); gap: var(--space-6); }
-      .cv-photo { width: 128px; height: 128px; }
-    }
-
     /* ── Sections ─────────────────────────────────────────────────────── */
 
     .cv-section {
-      padding-block: var(--space-8);
-      border-bottom: 1px solid var(--rule);
+      padding-bottom: var(--space-9);
     }
-
-    .cv-section:last-of-type { border-bottom: 0; }
     .cv-section .section-title { margin-bottom: var(--space-6); }
+
+    .cv-section + .cv-section .section-title {
+      padding-top: var(--space-5);
+      border-top: 4px solid var(--rule-heavy);
+    }
 
     /* ── Parcours ─────────────────────────────────────────────────────── */
 
-    .timeline {
-      display: flex;
-      flex-direction: column;
-      gap: var(--space-6);
-      border-left: 1px solid var(--rule);
-      padding-left: var(--space-6);
-    }
+    .timeline { display: flex; flex-direction: column; }
 
-    .timeline-item { position: relative; }
+    .timeline-item { padding-block: var(--space-6) var(--space-7); }
 
-    /* Le repère marque l'entrée sur le filet du parcours */
-    .timeline-item::before {
-      content: '';
-      position: absolute;
-      left: calc(var(--space-6) * -1 - 3px);
-      top: 0.6em;
-      width: 5px;
-      height: 5px;
-      border-radius: 50%;
-      background: var(--rule-strong);
+    .timeline-item + .timeline-item { border-top: 1px solid var(--rule-strong); }
+
+    .timeline-item:first-child { padding-top: 0; }
+
+    /* Le poste à gauche, ce que j'y ai fait à droite */
+    @media (min-width: 861px) {
+      .timeline-item {
+        display: grid;
+        grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+        grid-template-rows: auto auto 1fr;
+        column-gap: var(--col-gap);
+        justify-items: start;
+      }
+
+      .timeline-item > * { grid-column: 1; }
+      .timeline-item > ul { grid-column: 2; grid-row: 1 / span 3; }
     }
 
     .timeline-item h3 {
-      font-size: var(--step-1);
-      margin-bottom: var(--space-2);
+      font-size: 1.5rem;
+      line-height: 1.2;
+      margin-bottom: var(--space-3);
     }
 
     .timeline-item h3 a { color: inherit; text-decoration: none; }
@@ -135,7 +107,7 @@
 
     .timeline-meta {
       font-family: var(--font-body);
-      font-size: var(--step--1);
+      font-size: 1rem;
       color: var(--ink-faint);
       margin-bottom: var(--space-3);
     }
@@ -145,11 +117,12 @@
     .timeline-mention {
       display: inline-block;
       font-family: var(--font-body);
-      font-size: 0.72rem;
-      color: var(--accent);
-      background: var(--accent-soft);
-      border-radius: var(--radius-sm);
-      padding: 0.22rem 0.5rem;
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--ink);
+      background: var(--hl);
+      padding: 0.1rem 0.5rem;
+      align-self: start;
       margin-bottom: var(--space-3);
     }
 
@@ -164,7 +137,6 @@
       position: relative;
       padding-left: var(--space-5);
       color: var(--ink-soft);
-      font-size: 0.95rem;
     }
 
     .timeline-item li::before {
@@ -187,9 +159,9 @@
 
     .skills-group .skills-heading {
       font-family: var(--font-body);
-      font-size: 0.78rem;
-      font-weight: 600;
-      color: var(--ink-faint);
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--ink);
       margin-bottom: var(--space-3);
     }
 
@@ -201,7 +173,7 @@
 
     .skill-chip {
       font-family: var(--font-body);
-      font-size: 0.8rem;
+      font-size: 1rem;
       font-weight: 500;
       color: var(--ink-soft);
       background: var(--surface);
@@ -220,7 +192,7 @@
        cartes se touchaient bord à bord. */
     .two-col {
       display: grid;
-      gap: var(--space-5);
+      gap: var(--space-7) var(--col-gap);
     }
 
     @media (min-width: 641px) {
@@ -228,10 +200,7 @@
     }
 
     .info-card {
-      padding: var(--space-5);
-      background: var(--surface);
-      border: 1px solid var(--rule);
-      border-radius: var(--radius-lg);
+
     }
 
     .info-card h3 {
@@ -247,7 +216,6 @@
 
     .info-card li {
       color: var(--ink-soft);
-      font-size: 0.95rem;
     }
 
     .print-cta { margin-top: var(--space-6); }
@@ -260,10 +228,9 @@
 
         <nav class="site-nav"></nav>
 
-  <header class="cv-hero">
+  <header class="page-header">
     <div class="container">
-      <div class="cv-hero-inner">
-        <img src="Photo%20professionnel.webp" alt="Lydérick Henry" class="cv-photo" width="400" height="400">
+      <div class="with-portrait">
         <div>
           <h1 class="cv-name">Lydérick Henry</h1>
           <p class="cv-subtitle" data-en="Data &amp; Finance · FAAS Consultant · EY">Data et Finance · Consultant FAAS · EY</p>
@@ -275,6 +242,7 @@
             <span><span class="meta-label">loc →</span> Villeneuve d'Ascq (59)</span>
           </div>
         </div>
+        <div class="portrait"><img src="portrait-detoure.webp" alt="Lydérick Henry" width="800" height="794"></div>
       </div>
     </div>
   </header>
