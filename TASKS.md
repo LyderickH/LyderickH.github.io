@@ -31,7 +31,7 @@ Critère de fin : `PRODUCT.md` écrit à la racine, relu, et reconnu par `impecc
 - [x] `PRODUCT.md` écrit
 - [ ] Mode live non configuré dans cette session cloud (à lancer sur le PC avec `/impeccable live`)
 - [ ] À décider : mise à jour du statut affiché (M2 et alternance « jusqu'en août 2026 »)
-- [ ] À décider : le bouton « Télécharger le CV A4 (PDF) » pointe vers une page HTML (`projets/CV à jour.html`), pas un PDF
+- [x] À décider : le bouton « Télécharger le CV A4 (PDF) » pointe vers une page HTML (`projets/CV à jour.html`), pas un PDF
 
 # Critique + polish de tout le site, mise à jour du statut et du CV
 
@@ -61,12 +61,12 @@ Source des faits : profil LinkedIn fourni (PDF) — consultant FAAS chez EY à L
 - [x] Vérification finale Chromium : 72 chargements (18 pages × 2 tailles × 2 langues), 0 erreur JS, 0 fichier local manquant, seul débordement = CV A4 sur mobile (style figé)
 
 ## Non traité, à décider
-- [ ] Titres des projets « outil d'abord » (« Power BI - … ») : les reformuler par la question métier
+- [x] Titres des projets « outil d'abord » (« Power BI - … ») : les reformuler par la question métier
 - [ ] Ordre des diapositives : les projets 1, 2 et 4 s'ouvrent sur une page de navigation, pas sur l'analyse
 - [ ] Cartes « chiffres clés » qui ne sont pas des mesures (« OPML », « .docx », « Étoile ») sur les projets 1, 3, 4, 5, 7, 10
 - [ ] Projet 8 : remplacer les trois détails flous (575×450) par des pages entières du PDF
 - [ ] Projets 1 et 2 : le fichier de code M s'ouvre mal ; étiquette « DAX » sur les cartes sans mesure DAX montrée
-- [ ] CV A4 : âge « 22 ans » et adresse postale complète publiés
+- [x] CV A4 : âge « 22 ans » et adresse postale complète publiés
 - [ ] `projets/projet10/cover.svg` : fichier non utilisé qui enfreint les règles visuelles (à supprimer ?)
 - [ ] Ligne de contact du CV web au style terminal (« email → … »)
 - [ ] Mode sombre : les captures claires forment un bloc blanc dans le diaporama
@@ -125,7 +125,7 @@ Sources : dépôts `vca2-hub` (CLAUDE.md, TASKS.md, PITCH-TRUKODA.md, notes-jury
 - [ ] À confirmer : 3e place de la finale ou de l'arène « Shield the Business »
 - [ ] À confirmer : 100/100 Regis vient de l'audit d'entraînement (10h24) ; le score officiel n'est pas noté dans le hub
 - [ ] Liens trukoda.vercel.app non testés depuis le conteneur (403 du proxy)
-- [ ] Préexistant : le CV A4 déborde de 404 px à 390 px (page A4 fixe, style figé)
+- [x] Préexistant : le CV A4 déborde de 404 px à 390 px (page A4 fixe, style figé)
 
 # TruKoda en avant (accueil et À propos)
 
@@ -163,18 +163,26 @@ Critère de fin : 19 pages dans Chromium (1440 et 390 px, clair et sombre) sans 
 
 Points faibles relevés, à corriger après accord de Lydérick :
 
-- [ ] Atelier mémoire sur téléphone : libellés des graphiques à une lettre par ligne ; filtres hors clavier ; « ton sélection », « Associe »
-- [ ] projet12 : scénario modifié à 507,5 M affiché sous le nom « Baseline » (486,6 M ailleurs), sans explication
-- [ ] projet12 : « Les lauréats sont annoncés le 10 décembre 2026 », date passée
-- [ ] CV : pas de vrai PDF, bouton en bas de page, CV A4 non adapté au téléphone et en français seulement
-- [ ] Accueil sur ordinateur : TruKoda passe avant la personne, boutons coupés à 900 px de haut
-- [ ] « FAAS » non expliqué et « ouvert aux échanges » ambigu
-- [ ] Projets : pas de filtre par métier ; « ITGC », « reporting » et « controle » sans résultat
-- [ ] projet8 : la question de l'accueil ne reçoit pas de réponse chiffrée
-- [ ] Projets 1, 2, 4, 5, 6, 7 : contexte, rôle et conclusion absents
-- [ ] Diaporamas sur téléphone : captures à 20 % de leur taille, flèches posées dessus
-- [ ] projet9 : alerte sur un écart de 45 €
-- [ ] projet3 : étiquette « VBA » sans macro sur la page ni dans le fichier
-- [ ] CV A4 : adresse complète et âge publics, doré peu lisible, couleurs différentes du site
-- [ ] `projets/memoire/explorateur_donnees_67_2.html` garde sa propre palette sombre (seule la barre suit le Journal)
+- [x] Atelier mémoire sur téléphone : libellés des graphiques à une lettre par ligne ; filtres hors clavier ; « ton sélection », « Associe »
+- [x] projet12 : scénario modifié à 507,5 M affiché sous le nom « Baseline » (486,6 M ailleurs), sans explication
+- [x] projet12 : « Les lauréats sont annoncés le 10 décembre 2026 », date passée
+- [x] CV : pas de vrai PDF, bouton en bas de page, CV A4 non adapté au téléphone et en français seulement
+- [x] Accueil sur ordinateur : TruKoda passe avant la personne, boutons coupés à 900 px de haut
+- [x] « FAAS » non expliqué et « ouvert aux échanges » ambigu
+- [x] Projets : pas de filtre par métier ; « ITGC », « reporting » et « controle » sans résultat
+- [x] projet8 : la question de l'accueil ne reçoit pas de réponse chiffrée
+- [x] Projets 1, 2, 4, 5, 6, 7 : contexte, rôle et conclusion absents
+- [x] Diaporamas sur téléphone : captures à 20 % de leur taille, flèches posées dessus
+- [x] projet9 : alerte sur un écart de 45 €
+- [x] projet3 : étiquette « VBA » sans macro sur la page ni dans le fichier
+- [x] CV A4 : adresse complète et âge publics, doré peu lisible, couleurs différentes du site
+- [x] `projets/memoire/explorateur_donnees_67_2.html` garde sa propre palette sombre (seule la barre suit le Journal)
 - [ ] Photo source en 400 × 400 px : une version plus grande serait plus nette
+
+## Corrections après l'avis des juges : restes
+- [ ] Projets 1, 2, 4, 6, 7 : préciser le rôle (seul ou en groupe), information absente du site
+- [ ] projet9 : seuil d'alerte expliqué sur la page, mais non modifié dans le .pbix
+- [ ] projet8 : matrice peu contrastée dans la capture (nouvelle capture Power BI nécessaire)
+- [ ] Accueil en anglais : la diapositive TruKoda reste en français
+- [ ] Adresse et âge retirés du CV, mais toujours lisibles dans l'historique git public
+- [ ] Relancer `node generer-cv-pdf.js` après chaque modification du CV A4

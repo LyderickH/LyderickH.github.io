@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Projet Looker Studio - Pipeline BigQuery & Dataform - Lydérick Henry</title>
+  <title>Pipeline GCP : du questionnaire au tableau de bord - Lydérick Henry</title>
   <link rel="icon" href="favicon.png" type="image/png" />
     <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -22,7 +22,7 @@
   <script src="js/i18n.js" defer></script>
 </head>
 
-<body data-en-doctitle="Looker Studio Project - BigQuery &amp; Dataform Pipeline - Lydérick Henry">
+<body data-en-doctitle="GCP pipeline: from questionnaire to dashboard - Lydérick Henry">
 
             <a class="skip-link" href="#contenu">Aller au contenu</a>
 
@@ -31,12 +31,19 @@
   <header class="page-header">
     <div class="container">
       <a href="projets.html" class="back-link" data-en="← Projects">← Projets</a>
-      <h1 data-en="Looker Studio Pipeline: BigQuery &amp; Dataform">Pipeline Looker Studio : BigQuery & Dataform</h1>
+      <h1 data-en="GCP pipeline: from questionnaire to dashboard">Pipeline GCP : du questionnaire au tableau de bord</h1>
       <p class="page-lead" data-en="Cloud-native pipeline on GCP: BigQuery ingestion, Dataform modelling (dbt-style) and Looker Studio visualisation.">Pipeline cloud-native sur GCP : ingestion BigQuery, modélisation Dataform (style dbt) et visualisation Looker Studio.</p>
     </div>
   </header>
 
   <main id="contenu" class="container">
+    <dl class="fiche">
+      <div><dt data-en="Context">Contexte</dt><dd data-en="Survey for my thesis on generative AI in audit">Enquête de mon mémoire sur l'IA générative en audit</dd></div>
+      <div><dt data-en="Data">Données</dt><dd data-en="Google Forms responses, 24 at the time of the screenshots">Réponses Google Forms, 24 au moment des captures</dd></div>
+      <div><dt data-en="Tools">Outils</dt><dd data-en="BigQuery, Dataform (SQLX), Looker Studio">BigQuery, Dataform (SQLX), Looker Studio</dd></div>
+      <div class="fiche-resultat"><dt data-en="Finding">Résultat</dt><dd data-en="Responses feed the dashboard automatically. First signals: confidentiality is rated the most important risk, ahead of hallucinations.">Les réponses alimentent le tableau de bord automatiquement. Premiers signaux : la confidentialité est le risque jugé le plus important, devant les hallucinations.</dd></div>
+    </dl>
+
     <section class="content-section">
       <h2 data-en="Project Overview">Présentation du Projet</h2>
       <div class="content-body">
@@ -67,13 +74,13 @@
 
     <div class="slider-container" aria-label="Galerie du projet" data-en-aria-label="Project gallery">
       <div class="slider-wrapper">
-        <img src="projets/projet7/cloud_billing.webp" alt="Gestion de la facturation Cloud" data-en-alt="Cloud billing management" class="slide active" width="1600" height="792">
+        <img src="projets/projet7/looker_studio_p1.webp" alt="Dashboard Looker Studio p1" data-en-alt="Looker Studio dashboard p1" class="slide active" width="843" height="873">
+        <img src="projets/projet7/looker_studio_p2.webp" alt="Dashboard Looker Studio p2" data-en-alt="Looker Studio dashboard p2" class="slide" width="845" height="872">
+        <img src="projets/projet7/cloud_billing.webp" alt="Gestion de la facturation Cloud" data-en-alt="Cloud billing management" class="slide" width="1600" height="792">
         <img src="projets/projet7/bigquery_datasets.webp" alt="Structure BigQuery" data-en-alt="BigQuery structure" class="slide" width="1600" height="802">
         <img src="projets/projet7/bigquery_datasets_2.webp" alt="Table source_responses" class="slide" width="1600" height="802">
         <img src="projets/projet7/dataform_cleaning.webp" alt="Scripts SQLX de nettoyage" data-en-alt="SQLX cleaning scripts" class="slide" width="1600" height="784">
         <img src="projets/projet7/dataform_projet7.webp" alt="Graphe de dépendances" data-en-alt="Dependency graph" class="slide" width="1600" height="792">
-        <img src="projets/projet7/looker_studio_p1.webp" alt="Dashboard Looker Studio p1" data-en-alt="Looker Studio dashboard p1" class="slide" width="843" height="873">
-        <img src="projets/projet7/looker_studio_p2.webp" alt="Dashboard Looker Studio p2" data-en-alt="Looker Studio dashboard p2" class="slide" width="845" height="872">
 
         <div class="slide-controls">
           <button class="slide-btn prev" type="button" aria-label="Image précédente" data-en-aria-label="Previous image">‹</button>
@@ -94,8 +101,8 @@
       </div>
 
       <div class="caption">
-        <h3 id="caption-title">Gestion de la facturation Cloud</h3>
-        <p id="caption-text">Alertes budgétaires sur GCP.</p>
+        <h3 id="caption-title">Dashboard Looker Studio (Vue 1)</h3>
+        <p id="caption-text">Profil démographique et utilisation globale de l'IA.</p>
       </div>
     </div>
 
@@ -125,23 +132,23 @@
     document.getElementById('year').textContent = new Date().getFullYear();
 
     window.SLIDER_CAPTIONS = [
+    { title: "Dashboard Looker Studio (Vue 1)", text: "Profil démographique et utilisation globale de l'IA." },
+    { title: "Dashboard Looker Studio (Vue 2)", text: "Productivité et qualité perçue par type de tâche." },
     { title: "Gestion de la facturation Cloud", text: "Alertes budgétaires sur GCP." },
     { title: "Structure BigQuery", text: "Couches de données : audit_raw pour le brut et audit_final pour les données traitées." },
     { title: "Table source_responses", text: "Table BigQuery synchronisée avec le Google Sheet." },
     { title: "Scripts SQLX de nettoyage", text: "Dataform pour normaliser les réponses textuelles et calculer les scores." },
-    { title: "Graphe de dépendances", text: "Flux de données complet (Compiled Graph) dans Dataform." },
-    { title: "Dashboard Looker Studio (Vue 1)", text: "Profil démographique et utilisation globale de l'IA." },
-    { title: "Dashboard Looker Studio (Vue 2)", text: "Productivité et qualité perçue par type de tâche." }
+    { title: "Graphe de dépendances", text: "Flux de données complet (Compiled Graph) dans Dataform." }
     ];
 
     window.SLIDER_CAPTIONS_EN = [
+    { title: "Looker Studio dashboard (view 1)", text: "Respondent demographics and overall AI usage." },
+    { title: "Looker Studio dashboard (view 2)", text: "Perceived productivity and quality by task type." },
     { title: "Cloud billing management", text: "Budget alerts on GCP." },
     { title: "BigQuery structure", text: "Data layers: audit_raw for raw data, audit_final for processed data." },
     { title: "source_responses table", text: "BigQuery table kept in sync with the Google Sheet." },
     { title: "SQLX cleaning scripts", text: "Dataform to normalise free-text answers and compute scores." },
-    { title: "Dependency graph", text: "Full data flow (compiled graph) in Dataform." },
-    { title: "Looker Studio dashboard (view 1)", text: "Respondent demographics and overall AI usage." },
-    { title: "Looker Studio dashboard (view 2)", text: "Perceived productivity and quality by task type." }
+    { title: "Dependency graph", text: "Full data flow (compiled graph) in Dataform." }
     ];
   </script>
 

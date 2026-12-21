@@ -162,7 +162,7 @@
         conservé pour tout ce qui est déjà couvert.
 
      Attributs traduisibles : data-en-placeholder, data-en-alt,
-     data-en-aria-label, data-en-title. Le <title> du document se déclare
+     data-en-aria-label, data-en-title, data-en-href. Le <title> du document se déclare
      avec data-en-doctitle sur <body>.
      --------------------------------------------------------------------- */
 
@@ -170,7 +170,8 @@
     ['data-en-placeholder', 'placeholder'],
     ['data-en-alt', 'alt'],
     ['data-en-aria-label', 'aria-label'],
-    ['data-en-title', 'title']
+    ['data-en-title', 'title'],
+    ['data-en-href', 'href']
   ];
 
   function translateAttributes(el, isEn) {

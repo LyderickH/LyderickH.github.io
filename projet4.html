@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Projet de Revue de Presse Automatisée - Lydérick Henry</title>
+  <title>Revue de presse automatisée : du flux RSS au document Word - Lydérick Henry</title>
   <link rel="icon" href="favicon.png" type="image/png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -21,7 +21,7 @@
   <script src="js/slider.js" defer></script>
   <script src="js/i18n.js" defer></script>
 </head>
-<body data-en-doctitle="Automated Press Review Pipeline - Lydérick Henry">
+<body data-en-doctitle="Automated press review: from RSS feed to Word document - Lydérick Henry">
 
             <a class="skip-link" href="#contenu">Aller au contenu</a>
 
@@ -30,12 +30,19 @@
   <header class="page-header">
     <div class="container">
       <a href="projets.html" class="back-link" data-en="← Projects">← Projets</a>
-      <h1 data-en="Automated Press Review Pipeline">Projet de Revue de Presse Automatisée</h1>
+      <h1 data-en="Automated press review: from RSS feed to Word document">Revue de presse automatisée : du flux RSS au document Word</h1>
       <p class="page-lead" data-en="Press reviews generated automatically from RSS feeds, with AI summarisation (BART) and translation, exported to Word.">Génération automatique de revues de presse via flux RSS, résumé par IA (BART) et traduction, exportée en document Word.</p>
     </div>
   </header>
 
   <main id="contenu" class="container">
+    <dl class="fiche">
+      <div><dt data-en="Context">Contexte</dt><dd data-en="Automating a finance, IT and audit news watch">Automatiser une veille finance, IT et audit</dd></div>
+      <div><dt data-en="Data">Données</dt><dd data-en="RSS feeds exported from Feedly (OPML file)">Flux RSS exportés de Feedly (fichier OPML)</dd></div>
+      <div><dt data-en="Tools">Outils</dt><dd data-en="Python, BART for summaries, translation, Word export">Python, BART pour les résumés, traduction, export Word</dd></div>
+      <div class="fiche-resultat"><dt data-en="Finding">Résultat</dt><dd data-en="One run produces a formatted Word document, with translated and summarised articles and a table of contents, with no retyping.">Un seul lancement produit un document Word mis en page, avec articles traduits, résumés et table des matières, sans ressaisie.</dd></div>
+    </dl>
+
     <section class="content-section">
       <h2 data-en="Overview">Explications</h2>
       <p data-en="The goal was a tool that automates media monitoring and article summarisation from RSS feeds.">

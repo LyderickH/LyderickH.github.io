@@ -37,9 +37,7 @@
   /* Profil, recherche et fin de page : des filets en clair, des aplats en
      sombre. Seuls ces jetons changent, les règles sont communes. */
   --profil-bg: transparent;
-  --profil-pad: 0 0 0 36px;
-  --profil-pad-s: 0 0 24px;
-  --profil-rule: 1px solid var(--rule-strong);
+  --profil-pad: 0;
   --side-bg: transparent;
   --side-pad: 0;
   --side-pad-left: 36px;
@@ -133,8 +131,6 @@
 
   --profil-bg: var(--bg-muted);
   --profil-pad: 24px;
-  --profil-pad-s: 16px;
-  --profil-rule: 0;
   --side-bg: var(--bg-muted);
   --side-pad: 28px;
   --side-pad-left: 28px;

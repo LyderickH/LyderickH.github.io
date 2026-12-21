@@ -6,575 +6,275 @@
     <title>CV - Lydérick Henry</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-    
+    <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600;8..60,700;8..60,900&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+    <script src="../js/i18n.js" defer></script>
     <style>
+        /* Même direction que le site : empattements, vert bouteille, filets.
+           Une page A4 à l'impression, une colonne sur téléphone. */
         :root {
-            --dark-blue: #1e3a5f;
-            --main-red: #c7253e;
-            --main-gold: #e8b86d;
-            --dark-gold: #d4a056;
-            --dark-grey: #2c3e50;
-            --light-grey: #5a6c7d;
-            --bg-grey: #f4f4f4;
+            --ink: #111111;
+            --ink-soft: #3F4744;
+            --accent: #0B5D45;
+            --muted: #EFF3F1;
+            --rule: #BCC5C1;
+            --hl: #BFE5D6;
+            --serif: 'Source Serif 4', Georgia, serif;
+            --sans: 'Source Sans 3', 'Segoe UI', Arial, sans-serif;
         }
 
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
 
-        @page {
-            size: A4;
-            margin: 0;
-        }
-
-        html, body {
-            width: 210mm;
-            height: 297mm;
-            margin: 0;
-            padding: 0;
-            font-family: 'Lato', sans-serif;
-            font-size: 9pt;
-            line-height: 1.4;
-            -webkit-print-color-adjust: exact;
-            print-color-adjust: exact;
-            color-adjust: exact;
-        }
+        @page { size: A4; margin: 0; }
 
         body {
-            background-color: #ffffff;
+            font-family: var(--sans);
+            font-size: 9.6pt;
+            line-height: 1.35;
+            color: var(--ink);
+            background: #ffffff;
+            -webkit-print-color-adjust: exact;
+            print-color-adjust: exact;
         }
+
+        a { color: inherit; text-decoration: none; }
+        ul { list-style: none; }
 
         .resume-container {
             display: flex;
-            /* Inversion visuelle pour garder le sidebar à gauche alors qu'il est après le main dans le HTML */
             flex-direction: row-reverse;
             width: 210mm;
             height: 297mm;
-            background-color: #ffffff;
+            overflow: hidden;
         }
 
-        /* SIDEBAR */
-        .sidebar {
-            width: 73.5mm;
-            background-color: var(--dark-blue);
-            color: #ffffff;
-            padding: 8mm;
-            position: relative;
-            -webkit-print-color-adjust: exact;
-            print-color-adjust: exact;
-            color-adjust: exact;
-        }
+        .main-content { flex: 1; padding: 10mm 10mm 8mm 9mm; }
 
-        .sidebar a {
-            color: #ffffff;
-            text-decoration: none;
-        }
+        .sidebar { width: 66mm; padding: 10mm 7mm 8mm; background: var(--muted); }
 
-        .profile-header-bg {
-            position: absolute;
-            top: 0;
-            left: 0;
-            right: 0;
-            height: 55mm;
-            background-color: var(--dark-blue);
-            border-bottom-left-radius: 50% 15mm;
-            border-bottom-right-radius: 50% 15mm;
-            z-index: 0;
-            -webkit-print-color-adjust: exact;
-            print-color-adjust: exact;
-        }
+        .profile-pic { display: block; width: 100%; height: 44mm; object-fit: cover; object-position: 50% 20%; background: #ffffff; border: 0.3mm solid var(--rule); margin-bottom: 5mm; }
 
-        .profile-pic-wrapper {
-            position: relative;
-            z-index: 1;
-            text-align: center;
-            margin-top: 6mm;
-            margin-bottom: 6mm;
-        }
+        .main-header { border-bottom: 1.1mm solid var(--ink); padding-bottom: 3.5mm; }
+        .main-header h1 { font-family: var(--serif); font-weight: 900; font-size: 30pt; line-height: 1; letter-spacing: -0.035em; }
+        .main-header h2 { margin-top: 2mm; font-size: 11.5pt; font-weight: 600; color: var(--accent); }
 
-        .profile-pic {
-            width: 38mm;
-            height: 38mm;
-            border-radius: 50%;
-            border: 1.5mm solid #ffffff;
-            background-color: #ccc;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 11pt;
-            color: #333;
-            margin: 0 auto;
-            object-fit: cover;
-        }
+        .contact-info { display: flex; flex-wrap: wrap; gap: 0.5mm 5mm; margin-top: 2.5mm; color: var(--ink-soft); }
 
-        .sidebar-section {
-            position: relative;
-            z-index: 1;
-            margin-bottom: 5mm;
-        }
+        section h2 { font-family: var(--serif); font-weight: 700; font-size: 14pt; line-height: 1.15; letter-spacing: -0.015em; }
 
-        .sidebar-section h2 {
-            font-size: 1.3em;
-            text-transform: uppercase;
-            color: #ffffff;
-            border-bottom: 0.5mm solid var(--main-gold);
-            padding-bottom: 1mm;
-            margin-bottom: 3mm;
-            font-weight: 700;
-        }
+        .timeline-section { margin-top: 5mm; }
+        .timeline-section + .timeline-section { border-top: 0.6mm solid var(--ink); padding-top: 3.5mm; }
+        .timeline-section h2 { margin-bottom: 2.5mm; }
 
-        .sidebar-section p {
-            margin-bottom: 3mm;
-            font-size: 0.95em;
-            font-weight: 300;
-            line-height: 1.3;
-            text-align: justify;
-        }
+        .timeline-item { margin-bottom: 3.6mm; break-inside: avoid; }
+        .timeline-item h3 { font-family: var(--serif); font-size: 11pt; font-weight: 700; line-height: 1.2; }
+        .timeline-item h4 { font-size: 9.4pt; font-weight: 400; color: var(--ink-soft); margin-bottom: 1mm; }
+        .timeline-item > p { display: inline-block; font-size: 9pt; font-weight: 700; padding: 0 1.6mm; background: var(--hl); margin-bottom: 1mm; }
+        .timeline-item li { padding-left: 3.5mm; text-indent: -3.5mm; line-height: 1.33; }
+        .timeline-item li::before { content: '–'; display: inline-block; width: 3.5mm; text-indent: 0; color: var(--accent); }
 
-        .sidebar-section h3 {
-            font-size: 1.05em;
-            color: var(--main-gold);
-            margin-top: 3mm;
-            margin-bottom: 2mm;
-            font-weight: 700;
-        }
+        .sidebar-section + .sidebar-section { margin-top: 3.6mm; padding-top: 2.4mm; border-top: 0.3mm solid var(--rule); }
+        .sidebar-section h2 { margin-bottom: 1.5mm; font-size: 12.5pt; }
+        .sidebar-section h3 { font-size: 9.6pt; font-weight: 700; color: var(--accent); margin: 1.5mm 0 1mm; }
+        .sidebar li { margin-bottom: 1mm; line-height: 1.3; }
 
-        .sidebar ul {
-            list-style-type: disc;
-            padding-left: 4mm;
-            margin: 0;
-        }
-
-        .sidebar li {
-            margin-bottom: 1.5mm;
-            font-weight: 300;
-            font-size: 0.9em;
-            line-height: 1.3;
-        }
-
-        .links p {
-            display: flex;
-            align-items: center;
-            margin-bottom: 2mm;
-            font-weight: 400;
-            font-size: 0.9em;
-        }
-
-        .links .icon {
-            color: var(--main-gold);
-            font-size: 1.1em;
-            width: 5mm;
-            text-align: center;
-            margin-right: 2mm;
-            flex-shrink: 0;
-        }
-
-        /* MAIN CONTENT */
-        .main-content {
-            width: 136.5mm;
-            padding: 8mm 10mm;
-        }
-
-        .main-content a {
-            text-decoration: none;
-            color: inherit;
-        }
-
-        .main-header {
-            border-bottom: 1mm solid var(--main-red);
-            padding-bottom: 3mm;
-            margin-bottom: 2mm;
-        }
-
-        .main-header h1 {
-            font-size: 2.6em;
-            color: var(--main-red);
-            margin: 0 0 1mm 0;
-            text-transform: uppercase;
-            font-weight: 900;
-            line-height: 1.1;
-        }
-
-        .main-header h2 {
-            font-size: 1.15em;
-            color: var(--dark-grey);
-            margin: 0;
-            font-weight: 400;
-            line-height: 1.3;
-        }
-
-        .main-header .highlight {
-            color: var(--dark-gold);
-            font-weight: 700;
-        }
-
-        .contact-info {
-            margin-top: 3mm;
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 1.5mm 3mm;
-            font-size: 0.85em;
-            color: var(--light-grey);
-        }
-
-        .contact-info p {
-            margin: 0;
-            display: flex;
-            align-items: center;
-            line-height: 1.3;
-        }
-
-        .contact-info .icon {
-            color: var(--main-red);
-            width: 4mm;
-            text-align: center;
-            margin-right: 1.5mm;
-            font-size: 1em;
-            flex-shrink: 0;
-        }
-
-        .footer-note {
-            font-style: italic;
-            color: #777;
-            text-align: center;
-            font-size: 0.8em;
-            margin-top: 3mm;
-            margin-bottom: 3mm;
-        }
-
-        .footer-note .text-blue {
-            color: var(--dark-blue);
-            font-weight: 600;
-        }
-
-        .timeline-section {
-            margin-top: 5mm;
-        }
-
-        .timeline-section h2 {
-            font-size: 1.4em;
-            color: var(--dark-grey);
-            border-bottom: 0.5mm solid var(--main-red);
-            padding-bottom: 1mm;
-            margin-bottom: 4mm;
-            text-transform: uppercase;
-            font-weight: 700;
-        }
-
-        .timeline {
-            position: relative;
-            border-left: 0.8mm solid var(--dark-grey);
-            padding-left: 6mm;
-        }
-
-        .timeline-item {
-            margin-bottom: 5mm;
-            position: relative;
-            page-break-inside: avoid;
-        }
-
-        .timeline-item::before {
-            content: '';
-            position: absolute;
-            left: -9mm;
-            top: 0.5mm;
-            width: 3.5mm;
-            height: 3.5mm;
-            background: var(--dark-grey);
-            border: 0.8mm solid #ffffff;
-            border-radius: 50%;
-            z-index: 1;
-        }
-
-        .timeline-item h3 {
-            font-size: 1.1em;
-            color: var(--dark-blue);
-            font-weight: 700;
-            margin: 0 0 1mm 0;
-            line-height: 1.2;
-        }
-
-        .timeline-item h4 {
-            font-size: 0.95em;
-            color: var(--light-grey);
-            font-style: italic;
-            margin: 0 0 2mm 0;
-            font-weight: 400;
-            line-height: 1.2;
-        }
-
-        .timeline-item h4 .date {
-            font-weight: 700;
-            font-style: normal;
-        }
-
-        .timeline-item > p {
-            font-weight: 700;
-            margin: 1mm 0 2mm 0;
-            font-size: 0.95em;
-        }
-
-        .timeline-item ul {
-            list-style-type: disc;
-            padding-left: 4mm;
-            margin: 0;
-            font-size: 0.9em;
-        }
-
-        .timeline-item li {
-            margin-bottom: 1mm;
-            line-height: 1.3;
-        }
-
-        /* BARRE D'ACTION : visible à l'écran uniquement, absente de la page imprimée */
-        .print-bar {
-            position: fixed;
-            top: 8mm;
-            left: 218mm;
-            z-index: 10;
-            width: 62mm;
-        }
+        /* Barre d'action : à l'écran uniquement */
+        .print-bar { position: fixed; top: 10mm; left: 218mm; display: flex; flex-direction: column; gap: 2.5mm; width: 58mm; }
 
         .print-btn {
             display: block;
             width: 100%;
-            font-family: 'Lato', sans-serif;
-            font-size: 10.5pt;
-            font-weight: 700;
-            line-height: 1.3;
-            color: #ffffff;
-            background-color: var(--dark-blue);
-            border: 0;
-            border-radius: 1mm;
-            padding: 3.5mm 4mm;
+            font: 600 11pt/1.3 var(--sans);
+            text-align: center;
+            color: var(--ink);
+            background: #ffffff;
+            border: 0.3mm solid var(--ink);
+            padding: 3mm 4mm;
             cursor: pointer;
         }
 
-        .print-btn:hover {
-            background-color: var(--dark-grey);
+        .print-btn.primary { color: #ffffff; background: var(--accent); border-color: var(--accent); }
+        .print-btn:focus-visible { outline: 0.8mm solid var(--hl); outline-offset: 0.5mm; }
+
+        @media screen {
+            .resume-container { box-shadow: 0 0 0 1px var(--rule); }
         }
 
-        .print-btn:focus-visible {
-            outline: 0.8mm solid var(--main-gold);
-            outline-offset: 0.8mm;
-        }
-
-        .print-help {
-            margin-top: 2.5mm;
-            font-size: 9pt;
-            line-height: 1.4;
-            color: var(--light-grey);
-        }
-
-        /* Écran étroit : le bouton passe en bas à droite, par-dessus la page */
         @media screen and (max-width: 1080px) {
-            .print-bar {
-                top: auto;
-                left: auto;
-                right: 12px;
-                bottom: 12px;
-                width: auto;
-            }
-
-            .print-btn {
-                width: auto;
-                font-size: 15px;
-                padding: 14px 18px;
-                box-shadow: 0 2px 10px rgba(0, 0, 0, 0.35);
-            }
-
-            .print-help {
-                display: none;
-            }
+            .print-bar { position: static; flex-direction: row; width: 210mm; max-width: 100%; padding: 12px 16px; }
         }
 
-        /* PRINT SPECIFIC */
-        @media print {
-            .print-bar {
-                display: none !important;
-            }
-
-            body {
-                background-color: #ffffff !important;
-            }
-
-            .sidebar {
-                background-color: var(--dark-blue) !important;
-            }
-
-            .profile-header-bg {
-                background-color: var(--dark-blue) !important;
-            }
+        @media screen and (max-width: 800px) {
+            body { font-size: 16px; line-height: 1.5; }
+            .resume-container { flex-direction: column; width: 100%; height: auto; box-shadow: none; }
+            .main-content, .sidebar { width: 100%; padding: 20px 16px; }
+            .main-header h1 { font-size: 40px; }
+            .main-header h2 { font-size: 18px; }
+            .contact-info { flex-direction: column; gap: 6px; }
+            section h2, .sidebar-section h2 { font-size: 24px; }
+            .timeline-section { margin-top: 28px; }
+            .timeline-item { margin-bottom: 22px; }
+            .timeline-item h3 { font-size: 19px; }
+            .timeline-item h4, .timeline-item > p, .sidebar-section h3 { font-size: 16px; }
+            .timeline-item li { padding-left: 16px; text-indent: -16px; margin-bottom: 4px; }
+            .timeline-item li::before { width: 16px; }
+            .profile-pic { width: 160px; height: 160px; }
         }
+
+        @media print { .print-bar { display: none; } }
     </style>
 </head>
-<body>
+<body data-en-doctitle="Resume - Lydérick Henry">
     <div class="print-bar">
-        <button type="button" class="print-btn" onclick="window.print()">Imprimer ou enregistrer en PDF</button>
-        <p class="print-help">Dans la fenêtre d'impression, choisir « Enregistrer au format PDF » comme destination, format A4, marges « Aucune ».</p>
+        <a class="print-btn primary" href="cv-lyderick-henry.pdf" data-en-href="resume-lyderick-henry.pdf" data-en="Open the PDF">Ouvrir le PDF</a>
+        <button type="button" class="print-btn" onclick="window.print()" data-en="Print">Imprimer</button>
     </div>
     <div class="resume-container">
         <main class="main-content">
             <header class="main-header">
-                <h1>Lydérick HENRY</h1>
-                <h2> Consultant FAAS chez EY | <span class="highlight"> Master CGAO Big Data</span></h2>
-                
+                <h1>Lydérick Henry</h1>
+                <h2 data-en="Financial accounting advisory consultant (FAAS) at EY">Consultant en conseil comptable et financier (FAAS) chez EY</h2>
                 <div class="contact-info">
-                    <p><i class="fas fa-envelope icon" aria-hidden="true"></i>&nbsp; <a href="mailto:lyderickhenry@hotmail.fr">lyderickhenry@hotmail.fr</a></p>
-                    <p><i class="fas fa-birthday-cake icon" aria-hidden="true"></i>&nbsp;22 ans</p>
-                    <p><i class="fas fa-phone icon" aria-hidden="true"></i>&nbsp; <a href="tel:0619833633">06.19.83.36.33</a></p>
-                    <p><i class="fas fa-map-marker-alt icon" aria-hidden="true"></i>&nbsp;8 Allée des coursives, Villeneuve d'Ascq 59650</p>
+                    <p><a href="mailto:lyderickhenry@hotmail.fr">lyderickhenry@hotmail.fr</a></p>
+                    <p><a href="tel:0619833633">06.19.83.36.33</a></p>
+                    <p>Villeneuve d'Ascq (59)</p>
                 </div>
             </header>
 
-            <div class="footer-note">
-                Les entreprises, formations et profils de ce CV sont <span class="text-blue">cliquables</span>.
-            </div>
-
             <section class="timeline-section">
-                <h2>EXPÉRIENCES PROFESSIONNELLES</h2>
+                <h2 data-en="Professional experience">Expériences professionnelles</h2>
                 <div class="timeline">
                     <div class="timeline-item">
-                        <h3><a href="https://www.ey.com/fr_fr" target="_blank" rel="noopener">Consultant FAAS (Financial Accounting Advisory Services)</a></h3>
-                        <h4>EY Lille - <span class="date">Depuis oct. 2026</span></h4>
+                        <h3><a href="https://www.ey.com/fr_fr" target="_blank" rel="noopener" data-en="FAAS Consultant (Financial Accounting Advisory Services)">Consultant FAAS (Financial Accounting Advisory Services)</a></h3>
+                        <h4>EY Lille - <span class="date" data-en="Since Oct. 2026">Depuis oct. 2026</span></h4>
                         <ul>
-                            <li>Accompagnement des directions financières : comptabilité, reporting et outils EPM.</li>
-                            <li>Audit IT d'une solution EPM : accès, gestion des changements, flux de reporting.</li>
-                            <li>Appui à des projets de transformation finance (planification et reporting).</li>
+                            <li data-en="Support to finance departments: accounting, reporting and EPM tools.">Accompagnement des directions financières : comptabilité, reporting et outils EPM.</li>
+                            <li data-en="IT audit of an EPM solution: access, change management, reporting flows.">Audit IT d'une solution EPM : accès, gestion des changements, flux de reporting.</li>
+                            <li data-en="Support on finance transformation projects (planning and reporting).">Appui à des projets de transformation finance (planification et reporting).</li>
                         </ul>
                     </div>
 
                     <div class="timeline-item">
-                        <h3><a href="https://www.forvismazars.com/fr/" target="_blank" rel="noopener">Auditeur IT - Alternance</a></h3>
-                        <h4>Forvis Mazars France - <span class="date">Sept. 2025 – Août 2026</span></h4>
+                        <h3><a href="https://www.forvismazars.com/fr/" target="_blank" rel="noopener" data-en="IT Auditor - Work-study">Auditeur IT - Alternance</a></h3>
+                        <h4>Forvis Mazars France - <span class="date" data-en="Sept. 2025 – Aug. 2026">Sept. 2025 – Août 2026</span></h4>
                         <ul>
-                            <li>Analyse de l'environnement SI, évaluation du contrôle interne IT et des risques.</li>
-                            <li>Contrôles généraux informatiques (ITGC) et tests de contrôles automatisés (ITAC).</li>
-                            <li>Projets Data (Power BI et Alteryx), revue de processus métier et IT.</li>
+                            <li data-en="Review of the IT environment, assessment of IT internal control and risks.">Analyse de l'environnement SI, évaluation du contrôle interne IT et des risques.</li>
+                            <li data-en="IT general controls (ITGC) and tests of automated controls (ITAC).">Contrôles généraux informatiques (ITGC) et tests de contrôles automatisés (ITAC).</li>
+                            <li data-en="Data projects (Power BI and Alteryx), business and IT process reviews.">Projets Data (Power BI et Alteryx), revue de processus métier et IT.</li>
                         </ul>
                     </div>
 
                     <div class="timeline-item">
-                        <h3><a href="https://www.cic.fr/fr/index.html" target="_blank" rel="noopener">Contrôleur de gestion - Alternance</a></h3>
-                        <h4>CIC Nord Ouest - <span class="date">De sept. 2024 à août 2025</span></h4>
+                        <h3><a href="https://www.cic.fr/fr/index.html" target="_blank" rel="noopener" data-en="Management Controller - Work-study">Contrôleur de gestion - Alternance</a></h3>
+                        <h4>CIC Nord Ouest - <span class="date" data-en="Sept. 2024 – Aug. 2025">De sept. 2024 à août 2025</span></h4>
                         <ul>
-                            <li>Automatisation et fiabilisation du reporting récurrent via Excel et VBA.</li>
-                            <li>Outil d'analyse des RBE négatifs pour le réseau de 300 directeurs d'agence.</li>
-                            <li>Audit et contrôle de délégations d'autorisation et droits (macros Excel).</li>
-                            <li>Comité des Taux mensuel et analyses financières pour la tarification.</li>
-                            <li>Contrôle des frais généraux, suivi et participation au processus budgétaire.</li>
+                            <li data-en="Automated recurring reporting and made it more reliable with Excel and VBA.">Automatisation et fiabilisation du reporting récurrent via Excel et VBA.</li>
+                            <li data-en="Built a negative gross operating income analysis tool for a network of 300 branch managers.">Outil d'analyse des RBE négatifs pour le réseau de 300 directeurs d'agence.</li>
+                            <li data-en="Audit and control of delegations of authority and access rights (Excel macros).">Audit et contrôle de délégations d'autorisation et droits (macros Excel).</li>
+                            <li data-en="Monthly Rates Committee and financial analyses for pricing.">Comité des Taux mensuel et analyses financières pour la tarification.</li>
+                            <li data-en="Overhead control, monitoring and participation in the budget process.">Contrôle des frais généraux, suivi et participation au processus budgétaire.</li>
                         </ul>
                     </div>
 
                     <div class="timeline-item">
-                        <h3><a href="https://humafin.coop/" target="_blank" rel="noopener">Collaborateur comptable - Alternance</a></h3>
-                        <h4>Humafin Coop Lille - <span class="date">De juin 2022 à août 2024</span></h4>
+                        <h3><a href="https://humafin.coop/" target="_blank" rel="noopener" data-en="Accounting Assistant - Work-study">Collaborateur comptable - Alternance</a></h3>
+                        <h4>Humafin Coop Lille - <span class="date" data-en="June 2022 – Aug. 2024">De juin 2022 à août 2024</span></h4>
                         <ul>
-                            <li>Réalisation de la TVA mensuelle et trimestrielle pour 25 dossiers clients.</li>
-                            <li>Établissement des liasses fiscales et bilans prévisionnels.</li>
-                            <li>Suivi et mise à jour des mandats, paramétrage des logiciels comptables.</li>
-                            <li>Référent logiciel Welyb (formation interne et lien fournisseur).</li>
+                            <li data-en="Monthly and quarterly VAT returns for 25 client files.">Réalisation de la TVA mensuelle et trimestrielle pour 25 dossiers clients.</li>
+                            <li data-en="Tax returns and forecast balance sheets.">Établissement des liasses fiscales et bilans prévisionnels.</li>
+                            <li data-en="Mandate monitoring and updates, accounting software set-up.">Suivi et mise à jour des mandats, paramétrage des logiciels comptables.</li>
+                            <li data-en="Go-to person for Welyb software (in-house training and vendor contact).">Référent logiciel Welyb (formation interne et lien fournisseur).</li>
                         </ul>
                     </div>
                 </div>
             </section>
 
             <section class="timeline-section">
-                <h2>ÉTUDES & FORMATIONS</h2>
+                <h2 data-en="Education">Études et formations</h2>
                 <div class="timeline">
                     <div class="timeline-item">
-                        <h3><a href="https://iaelille.fr/formations/master-2-audit-comptable-et-financier/" target="_blank" rel="noopener">Master 2 - Contrôle de gestion et audit organisationnel (BIG DATA)</a></h3>
-                        <h4>IAE Lille - <span class="date">Sept. 2024 - Août 2026</span></h4>
-                        <p>Major de promotion</p>
+                        <h3><a href="https://iaelille.fr/formations/master-2-audit-comptable-et-financier/" target="_blank" rel="noopener" data-en="Master's degree - Management control and organisational audit (Big Data)">Master 2 - Contrôle de gestion et audit organisationnel (Big Data)</a></h3>
+                        <h4>IAE Lille - <span class="date" data-en="Sept. 2024 – Aug. 2026">Sept. 2024 - Août 2026</span></h4>
+                        <p data-en="Top of the class">Major de promotion</p>
                         <ul>
-                            <li>Formation orientée audit, contrôle de gestion et systèmes d'information, avec spécialisation en data et transformation numérique.</li>
-                            <li>Systèmes d'information (ERP, Power BI, Power Platform, IA)</li>
-                            <li>Audit & contrôle de gestion (industriel, social, RSE)</li>
-                            <li>Comptabilité / Finance (IFRS, fusion, budget, trésorerie)</li>
+                            <li data-en="Audit, management control and information systems, specialising in data and digital transformation.">Formation orientée audit, contrôle de gestion et systèmes d'information, avec spécialisation en data et transformation numérique.</li>
+                            <li data-en="Information systems (ERP, Power BI, Power Platform, AI)">Systèmes d'information (ERP, Power BI, Power Platform, IA)</li>
+                            <li data-en="Audit and management control (industrial, social, CSR)">Audit & contrôle de gestion (industriel, social, RSE)</li>
+                            <li data-en="Accounting and finance (IFRS, mergers, budget, treasury)">Comptabilité / Finance (IFRS, fusion, budget, trésorerie)</li>
                         </ul>
                     </div>
                     
                     <div class="timeline-item">
-                        <h3><a href="https://iaelille.fr/formations/licence-3-comptabilite-controle-audit/" target="_blank" rel="noopener">Licence CCA (Comptabilité, Contrôle, Audit)</a></h3>
-                        <h4>IAE Lille - <span class="date">Août 2023 - Août 2024</span></h4>
-                        <p>Major de promotion</p>
+                        <h3><a href="https://iaelille.fr/formations/licence-3-comptabilite-controle-audit/" target="_blank" rel="noopener" data-en="Bachelor's degree - Accounting, Control, Audit">Licence CCA (Comptabilité, Contrôle, Audit)</a></h3>
+                        <h4>IAE Lille - <span class="date" data-en="Aug. 2023 – Aug. 2024">Août 2023 - Août 2024</span></h4>
+                        <p data-en="Top of the class">Major de promotion</p>
                     </div>
 
                     <div class="timeline-item">
-                        <h3><a href="https://iut.univ-lille.fr/" target="_blank" rel="noopener">BUT GEA (option GC2F)</a></h3>
-                        <h4>IUT A - Université de Lille - <span class="date">Janv. 2022 - Juil. 2023</span></h4>
-                        <p>Major de promotion</p>
+                        <h3><a href="https://iut.univ-lille.fr/" target="_blank" rel="noopener" data-en="BUT GEA - Two-year degree in business administration (accounting, tax and finance)">BUT GEA (option GC2F)</a></h3>
+                        <h4>IUT A - Université de Lille - <span class="date" data-en="Jan. 2022 – July 2023">Janv. 2022 - Juil. 2023</span></h4>
+                        <p data-en="Top of the class">Major de promotion</p>
                     </div>
                 </div>
             </section>
         </main>
 
         <aside class="sidebar">
-            <div class="profile-header-bg"></div>
-
-            <div class="profile-pic-wrapper">
-                <img src="../Photo%20professionnel.jpeg" alt="Photo de profil" class="profile-pic" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
-                <div class="profile-pic" style="display: none;">Pas d'image</div>
-            </div>
+            <img src="../portrait-detoure.webp" alt="Portrait de Lydérick Henry" data-en-alt="Portrait of Lydérick Henry" class="profile-pic" width="800" height="794">
 
             <section class="sidebar-section">
-                <h2>À PROPOS</h2>
-                <p>
-                    Consultant FAAS chez EY à Lille depuis <b>octobre 2026.</b> Diplômé du Master CGAO (Big Data) de l'IAE Lille.</p>
+                <h2 data-en="Profile">Profil</h2>
+                <p data-en="Accounting and audit background, solid data skills. Master CGAO (Big Data), IAE Lille, top of the class at every level.">Formation comptable et audit, compétences data solides. Master CGAO (Big Data) de l'IAE Lille, major de promotion à chaque cycle.</p>
             </section>
 
             <section class="sidebar-section">
-                <h2>COMPÉTENCES</h2>
+                <h2 data-en="Skills">Compétences</h2>
                 
-                <h3>Compétences informatiques</h3>
                 <ul>
-                    <li><b>BI </b>: Power BI (DAX, DataViz), Tableau, Alteryx</li>
-                    <li><b>Excel avancé </b>(TCD, VBA, Power Query)</li>
+                    <li data-en="&lt;b&gt;BI&lt;/b&gt;: Power BI (DAX, DataViz), Tableau, Alteryx"><b>BI</b> : Power BI (DAX, DataViz), Tableau, Alteryx</li>
+                    <li data-en="&lt;b&gt;Advanced Excel&lt;/b&gt; (pivot tables, VBA, Power Query)"><b>Excel avancé </b>(TCD, VBA, Power Query)</li>
                     <li><b>GCP </b> (GCS, BigQuery, Dataform, Looker Studio)</li>
-                    <li><b>Outils comptables & financiers </b>: SAP, RCA, MyUnisoft, MEG</li>
-                    <li><b>Langages de programmation </b>: Python, SQL, HTML/CSS</li>
-                    <li><b>Bases de données</b> : MySQL, PostgreSQL, Access</li>
-                    <li><b>Bureautique </b>: Word, PowerPoint, Suite Google</li>
+                    <li data-en="&lt;b&gt;Accounting and finance tools&lt;/b&gt;: SAP, RCA, MyUnisoft, MEG"><b>Outils comptables & financiers </b>: SAP, RCA, MyUnisoft, MEG</li>
+                    <li data-en="&lt;b&gt;Programming languages&lt;/b&gt;: Python, SQL, HTML/CSS"><b>Langages de programmation </b>: Python, SQL, HTML/CSS</li>
+                    <li data-en="&lt;b&gt;Databases&lt;/b&gt;: MySQL, PostgreSQL, Access"><b>Bases de données</b> : MySQL, PostgreSQL, Access</li>
+                    <li data-en="&lt;b&gt;Office tools&lt;/b&gt;: Word, PowerPoint, Google Workspace"><b>Bureautique </b>: Word, PowerPoint, Suite Google</li>
                 </ul>
 
-                <h3>Communication</h3>
+                <h3 data-en="Collaboration">Communication</h3>
                 <ul>
                     <li>Teams, Slack, Outlook, Meet, Jira, Trello, Welyb</li>
                 </ul>
             </section>
 
             <section class="sidebar-section">
-                <h2>LANGUES</h2>
+                <h2 data-en="Languages">Langues</h2>
                 <ul>
-                    <li>Français</li>
-                    <li>Anglais (Toeic 900/990)</li>
+                    <li data-en="French (native)">Français</li>
+                    <li data-en="English (TOEIC 900/990)">Anglais (Toeic 900/990)</li>
                 </ul>
             </section>
 
             <section class="sidebar-section">
-                <h2>SAVOIR-ÊTRE</h2>
+                <h2 data-en="Soft skills">Savoir-être</h2>
                 <ul>
-                    <li>Force de proposition, curiosité</li>
-                    <li>Adaptabilité, aisance relationnelle</li>
+                    <li data-en="Proactive, curious">Force de proposition, curiosité</li>
+                    <li data-en="Adaptable, strong interpersonal skills">Adaptabilité, aisance relationnelle</li>
                 </ul>
             </section>
 
             <section class="sidebar-section">
-                <h2>CERTIFICATIONS ET PRIX</h2>
+                <h2 data-en="Certifications and awards">Certifications et prix</h2>
                 <ul>
-                    <li><a href="https://learn.microsoft.com/fr-fr/credentials/certifications/power-platform-fundamentals/" target="_blank" rel="noopener"><b>PL-900</b> : Microsoft Power Platform Fundamentals</a></li>
-                    <li><a href="https://lyderickh.github.io/projet11.html" target="_blank" rel="noopener"><b>3e place</b> : hackathon Vibe Coding Arena II (déc. 2026)</a></li>
+                    <li><a href="https://learn.microsoft.com/fr-fr/credentials/certifications/power-platform-fundamentals/" target="_blank" rel="noopener" data-en="&lt;b&gt;PL-900&lt;/b&gt;: Microsoft Power Platform Fundamentals"><b>PL-900</b> : Microsoft Power Platform Fundamentals</a></li>
+                    <li><a href="https://lyderickh.github.io/projet11.html" target="_blank" rel="noopener" data-en="&lt;b&gt;3rd place&lt;/b&gt;: Vibe Coding Arena II hackathon (Dec. 2026)"><b>3e place</b> : hackathon Vibe Coding Arena II (déc. 2026)</a></li>
                 </ul>
             </section>
 
-            <section class="sidebar-section links">
-                <h2>LIENS</h2>
-                <p><i class="fab fa-linkedin icon" aria-hidden="true"></i>&nbsp; <a href="https://www.linkedin.com/in/lyderickhenry/" target="_blank" rel="noopener">@LydérickHenry</a></p>
-                <p><i class="fas fa-briefcase icon" aria-hidden="true"></i>&nbsp; <a href="https://lyderickh.github.io/" target="_blank" rel="noopener">Portfolio : lyderickh.github.io/</a></p>
+            <section class="sidebar-section">
+                <h2 data-en="Links">Liens</h2>
+                <ul>
+                    <li><a href="https://www.linkedin.com/in/lyderickhenry/" target="_blank" rel="noopener">linkedin.com/in/lyderickhenry</a></li>
+                    <li><a href="https://lyderickh.github.io/" target="_blank" rel="noopener">lyderickh.github.io</a></li>
+                </ul>
             </section>
         </aside>
     </div>

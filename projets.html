@@ -32,7 +32,7 @@
     <div class="container">
       <a href="index.html" class="back-link">← Accueil</a>
       <h1 data-en="Projects">Projets</h1>
-      <p class="page-lead" data-en="Twelve projects in business intelligence, automation and data engineering. Filter by tech stack.">Douze réalisations en business intelligence, automatisation et ingénierie de données. Filtrez par famille d'outils.</p>
+      <p class="page-lead" data-en="Twelve projects in business intelligence, automation and data engineering. Filter by business area or by tool.">Douze réalisations en business intelligence, automatisation et ingénierie de données. Filtrez par métier ou par outil.</p>
     </div>
   </header>
 
@@ -47,13 +47,25 @@
       </div>
 
       <div class="toolbar-controls">
+        <div class="filtres-groupes">
+        <div class="filtres" role="group" aria-label="Filtrer les projets par métier" data-en-aria-label="Filter projects by business area">
+          <span class="filtres-titre" data-en="Area">Métier</span>
+          <button class="filtre" type="button" data-metier="tous" aria-pressed="true" data-en="All">Tous</button>
+          <button class="filtre" type="button" data-metier="audit" aria-pressed="false" data-en="Audit and control">Audit et contrôle</button>
+          <button class="filtre" type="button" data-metier="pilotage" aria-pressed="false" data-en="Budget and planning">Budget et pilotage</button>
+          <button class="filtre" type="button" data-metier="finance" aria-pressed="false" data-en="Financial and risk analysis">Analyse financière et risque</button>
+          <button class="filtre" type="button" data-metier="data" aria-pressed="false" data-en="Data tooling">Outils data</button>
+        </div>
+
         <div class="filtres" role="group" aria-label="Filtrer les projets par famille d'outils" data-en-aria-label="Filter projects by tech stack">
+          <span class="filtres-titre" data-en="Tool">Outil</span>
           <button class="filtre" type="button" data-filtre="tous" aria-pressed="true" data-en="All">Tous</button>
           <button class="filtre" type="button" data-filtre="powerbi" aria-pressed="false">Power BI</button>
           <button class="filtre" type="button" data-filtre="ia" aria-pressed="false" data-en="Python &amp; AI">Python et IA</button>
           <button class="filtre" type="button" data-filtre="cloud" aria-pressed="false" data-en="Cloud &amp; SQL">Cloud et SQL</button>
           <button class="filtre" type="button" data-filtre="tableau" aria-pressed="false">Tableau</button>
           <button class="filtre" type="button" data-filtre="excel" aria-pressed="false">Excel</button>
+        </div>
         </div>
 
         <div class="view-toggle" role="group" aria-label="Mode d'affichage" data-en-aria-label="Display mode">
@@ -73,7 +85,7 @@
 
     <div class="work-list grid-view" id="liste">
 
-          <a href="projet12.html" class="work-item" data-mots="pigment epm fp&amp;a planification budget prévision what-if scénario contrôle de gestion finance concours claude ia" data-familles="ia">
+          <a href="projet12.html" class="work-item" data-mots="pigment epm fp&amp;a planification budget prévision what-if scénario contrôle de gestion finance concours claude ia reporting atterrissage" data-metiers="pilotage" data-familles="ia">
             <div class="work-media">
               <img src="projets/projet12/cover.webp" alt="Accueil de Lumina 2026 Planner : au rythme actuel, 2026 atterrit à 486,6 M USD, 0,4 % sous le budget" data-en-alt="Lumina 2026 Planner home: at today's pace, 2026 lands at USD 486.6M, 0.4% under budget" loading="lazy" width="1280" height="750">
             </div>
@@ -90,7 +102,7 @@
             </div>
           </a>
 
-          <a href="projet11.html" class="work-item" data-mots="hackathon fraude virement sécurité audit finance next.js typescript supabase stripe claude" data-familles="ia">
+          <a href="projet11.html" class="work-item" data-mots="hackathon fraude virement sécurité audit finance next.js typescript supabase stripe claude contrôle interne paiement rib" data-metiers="audit" data-familles="ia">
             <div class="work-media">
               <img src="projets/projet11/cover.webp" alt="Diapositive de la finale TruKoda : un doute ? Rappelez, demandez le code" data-en-alt="TruKoda final slide: in doubt? Call back and ask for the code" loading="lazy" width="1280" height="800">
             </div>
@@ -107,25 +119,26 @@
               </ul>
             </div>
           </a>
-          <a href="projet8.html" class="work-item" data-mots="audit assurance risque tarification finance" data-familles="powerbi">
+          <a href="projet8.html" class="work-item" data-mots="audit assurance risque tarification finance reporting" data-metiers="finance" data-familles="powerbi">
             <div class="work-media">
               <img src="projets/projet8/pbi_page-0002.webp" alt="Page « Profil de risque croisé » du dashboard : indice de coût assurance par tranche d'âge et type de véhicule" data-en-alt="Cross-risk profile page of the dashboard: insurance cost index by age band and vehicle type" loading="lazy" width="1600" height="925">
             </div>
             <div>
-              <span class="work-index" data-en="Recruitment test">Test de recrutement</span>
-              <h2 class="work-title" data-en="Power BI - Road Accident &amp; Insurance Analysis">Power BI - Analyse Accidents et Assurance</h2>
+              <span class="work-index" data-en="Recruitment test · Power BI">Test de recrutement · Power BI</span>
+              <h2 class="work-title" data-en="Road accidents: which profiles cost the insurer most?">Accidents de la route : quels profils coûtent le plus à l'assureur ?</h2>
               <p class="work-desc" data-en="Simulated client brief: a Power BI dashboard and a PowerPoint deliverable following an imposed angle of analysis, on the BAAC 2021 dataset.">Commande client fictive : dashboard Power BI et restitution PowerPoint selon un angle d'analyse imposé, sur les données BAAC 2021.</p>
               <ul class="tag-list">
                 <li class="tag">Power BI</li><li class="tag">DAX</li><li class="tag">PowerPoint</li>
               </ul>
             </div>
           </a>
-<a href="projet9.html" class="work-item" data-mots="python contrôle de gestion budget finance" data-familles="powerbi ia">
+<a href="projet9.html" class="work-item" data-mots="python contrôle de gestion budget finance reporting écart matérialité" data-metiers="pilotage" data-familles="powerbi ia">
             <div class="work-media">
-              <img src="projets/projet9/image-1784405802425.webp" alt="Matrice Power BI « Suivi Réel vs Budget » par service, avec écarts et commentaire automatique des dérives" data-en-alt="Power BI matrix &quot;Actual vs Budget&quot; by department, with variances and automatic comment on overruns" loading="lazy" width="1270" height="795">
+              <img src="projets/projet9/matrice-reel-budget.webp" alt="Matrice Power BI « Suivi Réel vs Budget » par service, avec écarts et commentaire automatique des dérives" data-en-alt="Power BI matrix &quot;Actual vs Budget&quot; by department, with variances and automatic comment on overruns" loading="lazy" width="960" height="709">
             </div>
             <div>
-              <h2 class="work-title">Power BI × Claude</h2>
+              <span class="work-index" data-en="Management control · Power BI and AI">Contrôle de gestion · Power BI et IA</span>
+              <h2 class="work-title" data-en="Actual against budget: a Power BI report built with an AI">Réel contre budget : un rapport Power BI construit avec une IA</h2>
               <p class="work-desc" data-en="Have an agentic AI (Claude Code) build a complete Power BI report: Python dataset, TMDL/DAX model, and debugging through to a verified rendering.">Faire construire un rapport Power BI complet par une IA agentique (Claude Code) : dataset Python, modèle TMDL/DAX et débogage jusqu'au rendu vérifié.</p>
               <ul class="tag-list">
                 <li class="tag">Power BI</li>
@@ -135,11 +148,12 @@
               </ul>
             </div>
           </a>
-<a href="projet10.html" class="work-item" data-mots="regex sql python data" data-familles="ia">
+<a href="projet10.html" class="work-item" data-mots="regex sql python data nettoyage de données" data-metiers="data" data-familles="ia">
             <div class="work-media">
               <img src="projets/projet10/cover.png" alt="Regex Genius - Déduction d'expressions régulières par l'exemple" data-en-alt="Regex Genius - Regular expression deduction from examples" loading="lazy" width="800" height="500">
             </div>
             <div>
+              <span class="work-index" data-en="Online tool · Regex">Outil en ligne · Regex</span>
               <h2 class="work-title" data-en="Regex by Example: Deduce Patterns From Data">Regex par l'exemple : déduire un motif depuis vos données</h2>
               <p class="work-desc" data-en="Inspired by Power Query's 'Column From Examples': paste raw data, type 2 or 3 expected outputs, and the tool deduces the regex. 100% local with WebGPU AI (Qwen 2.5-Coder), multi-column and exports.">Inspiré de « Colonne à partir d'exemples » de Power Query : collez vos données, donnez 2 ou 3 exemples attendus et l'outil déduit la regex. 100% local avec IA WebGPU, multi-colonnes et exports.</p>
               <ul class="tag-list">
@@ -151,12 +165,13 @@
               </ul>
             </div>
           </a>
-<a href="projet1.html" class="work-item" data-mots="immobilier power query sql finance" data-familles="powerbi">
+<a href="projet1.html" class="work-item" data-mots="immobilier power query sql finance reporting open data" data-metiers="finance" data-familles="powerbi">
             <div class="work-media">
               <img src="projets/portfolio%20accueil%20immobilier.webp" alt="Dashboard Power BI d'analyse du marché immobilier français" data-en-alt="Power BI dashboard analysing the French real estate market" loading="lazy" width="760" height="388">
             </div>
             <div>
-              <h2 class="work-title" data-en="Power BI - Real Estate Analysis">Power BI - Analyse Immobilière</h2>
+              <span class="work-index" data-en="Market analysis · Power BI">Analyse de marché · Power BI</span>
+              <h2 class="work-title" data-en="French property: where is the rental yield highest?">Immobilier français : où le rendement locatif est-il le plus fort ?</h2>
               <p class="work-desc" data-en="Purchase simulator and analysis of the French property market over 2019-2024, built on data.gouv open data.">Simulateur d'achat et analyse du marché immobilier français sur la période 2019–2024, à partir des données data.gouv.</p>
               <ul class="tag-list">
                 <li class="tag">Power BI</li>
@@ -164,12 +179,13 @@
               </ul>
             </div>
           </a>
-<a href="projet2.html" class="work-item" data-mots="banque budget trésorerie finance power query" data-familles="powerbi">
+<a href="projet2.html" class="work-item" data-mots="banque budget trésorerie finance power query reporting" data-metiers="pilotage" data-familles="powerbi">
             <div class="work-media">
               <img src="projets/Tableau%20de%20bord%20suivi%20bancaire.webp" alt="Tableau de bord Power BI de suivi bancaire" data-en-alt="Power BI banking tracker dashboard" loading="lazy" width="760" height="429">
             </div>
             <div>
-              <h2 class="work-title" data-en="Power BI - Banking Tracker">Power BI - Suivi Bancaire</h2>
+              <span class="work-index" data-en="Budget tracking · Power BI">Suivi budgétaire · Power BI</span>
+              <h2 class="work-title" data-en="Banking tracker: where does the budget slip?">Suivi bancaire : où le budget dérape-t-il ?</h2>
               <p class="work-desc" data-en="Personal dashboard tracking spending, cash flows and budget comparison by category.">Tableau de bord personnel de suivi des dépenses, flux financiers et comparaison budgétaire par catégorie.</p>
               <ul class="tag-list">
                 <li class="tag">Power BI</li>
@@ -177,12 +193,13 @@
               </ul>
             </div>
           </a>
-<a href="projet7.html" class="work-item" data-mots="sql cloud mémoire enquête audit" data-familles="cloud">
+<a href="projet7.html" class="work-item" data-mots="sql cloud mémoire enquête audit reporting looker studio" data-metiers="audit data" data-familles="cloud">
             <div class="work-media">
               <img src="projets/projet7/dataform_projet7.webp" alt="Pipeline de données sur Google Cloud Platform avec Dataform" data-en-alt="Data pipeline on Google Cloud Platform with Dataform" loading="lazy" width="1600" height="792">
             </div>
             <div>
-              <h2 class="work-title" data-en="GCP Data Pipeline">Pipeline de données GCP</h2>
+              <span class="work-index" data-en="Audit survey · Google Cloud">Enquête en audit · Google Cloud</span>
+              <h2 class="work-title" data-en="From questionnaire to dashboard: a GCP pipeline">Du questionnaire au tableau de bord : un pipeline GCP</h2>
               <p class="work-desc" data-en="Cloud-native pipeline on GCP: BigQuery ingestion, Dataform modelling (dbt-style) and Looker Studio visualisation.">Pipeline cloud-native sur GCP : ingestion BigQuery, modélisation Dataform (style dbt) et visualisation Looker Studio.</p>
               <ul class="tag-list">
                 <li class="tag">BigQuery</li>
@@ -192,11 +209,12 @@
               </ul>
             </div>
           </a>
-<a href="projet4.html" class="work-item" data-mots="veille audit finance ia" data-familles="ia">
+<a href="projet4.html" class="work-item" data-mots="veille audit finance ia rss word" data-metiers="audit data" data-familles="ia">
             <div class="work-media">
               <img src="projets/D%C3%A9moArticles.webp" alt="Revue de presse générée automatiquement à partir de flux RSS" data-en-alt="Press review generated automatically from RSS feeds" loading="lazy" width="760" height="391">
             </div>
             <div>
+              <span class="work-index" data-en="Finance and audit news · Python">Veille finance et audit · Python</span>
               <h2 class="work-title" data-en="Automated Press Review">Revue de presse automatisée</h2>
               <p class="work-desc" data-en="Press reviews generated automatically from RSS feeds, with AI summarisation (BART) and translation, exported to Word.">Génération automatique de revues de presse via flux RSS, résumé par IA (BART) et traduction, exportée en document Word.</p>
               <ul class="tag-list">
@@ -205,12 +223,13 @@
               </ul>
             </div>
           </a>
-<a href="projet5.html" class="work-item" data-mots="budget contrôle de gestion etl finance" data-familles="powerbi">
+<a href="projet5.html" class="work-item" data-mots="budget contrôle de gestion etl finance reporting" data-metiers="pilotage" data-familles="powerbi">
             <div class="work-media">
               <img src="projets/projet5/accueil.webp" alt="Dashboard Power BI pour un restaurant" data-en-alt="Power BI dashboard for a restaurant" loading="lazy" width="760" height="440">
             </div>
             <div>
-              <h2 class="work-title" data-en="Power BI - Restaurant Dashboard">Power BI - Dashboard Restauration</h2>
+              <span class="work-index" data-en="Budget tracking · Power BI">Suivi budgétaire · Power BI</span>
+              <h2 class="work-title" data-en="Restaurant chain: is the budget on track?">Restauration : le budget est-il tenu ?</h2>
               <p class="work-desc" data-en="Analytics dashboard for &quot;L'Atelier des Saveurs&quot;: overview, budget tracking and a sales simulator.">Dashboard analytique pour « L'Atelier des Saveurs » : vue globale, suivi budgétaire et simulateur de ventes.</p>
               <ul class="tag-list">
                 <li class="tag">Power BI</li>
@@ -218,12 +237,13 @@
               </ul>
             </div>
           </a>
-<a href="projet6.html" class="work-item" data-mots="finance investissement" data-familles="tableau">
+<a href="projet6.html" class="work-item" data-mots="finance investissement enquête" data-metiers="finance" data-familles="tableau">
             <div class="work-media">
               <img src="projets/projet6/projet%20tableau%20de%20bord.webp" alt="Tableau de bord d'analyse financière réalisé sous Tableau" data-en-alt="Financial analysis dashboard built in Tableau" loading="lazy" width="1600" height="899">
             </div>
             <div>
-              <h2 class="work-title" data-en="Tableau - Investor Behaviour Analysis">Tableau - Analyse Financière</h2>
+              <span class="work-index" data-en="Survey analysis · Tableau">Analyse d'enquête · Tableau</span>
+              <h2 class="work-title" data-en="Investors: what do they prefer, and why?">Épargnants : que préfèrent-ils, et pourquoi ?</h2>
               <p class="work-desc" data-en="Investment analysis and investor profile segmentation from a Kaggle dataset.">Analyse d'investissements et classification de profils d'investisseurs à partir d'un dataset Kaggle.</p>
               <ul class="tag-list">
                 <li class="tag">Tableau</li>
@@ -231,21 +251,23 @@
               </ul>
             </div>
           </a>
-<a href="projet3.html" class="work-item" data-mots="comptabilité audit finance analyse financière" data-familles="excel">
+<a href="projet3.html" class="work-item" data-mots="comptabilité audit finance analyse financière états financiers reporting" data-metiers="finance" data-familles="excel">
             <div class="work-media">
               <img src="projets/Tableau%20des%20sig.webp" alt="Tableau Excel des soldes intermédiaires de gestion" data-en-alt="Excel table of intermediate management balances" loading="lazy" width="760" height="332">
             </div>
             <div>
-              <h2 class="work-title" data-en="Excel - Financial Statements, Cash Flow &amp; Ratios">Excel - SIG, CAF et Ratios</h2>
+              <span class="work-index" data-en="Financial analysis · Excel">Analyse financière · Excel</span>
+              <h2 class="work-title" data-en="Income statement, cash flow and ratios: reading a company's health">SIG, CAF et ratios : lire la santé d'une entreprise</h2>
               <p class="work-desc" data-en="Automated financial statements: restated income statement, operating cash flow and accounting ratios.">Automatisation des états financiers : Soldes Intermédiaires de Gestion, Capacité d'Autofinancement et ratios comptables.</p>
               <ul class="tag-list">
                 <li class="tag">Excel</li>
-                <li class="tag">VBA</li>
               </ul>
             </div>
           </a>
 
     </div>
+
+    <p id="voir-aussi" class="voir-aussi" hidden></p>
 
     <div id="no-results" class="no-results" style="display:none;">
       <p class="no-results-title" data-en="No project matches your search">Aucun projet ne correspond à votre recherche</p>
@@ -272,7 +294,9 @@
 
     (function() {
       const searchInput = document.getElementById('projet-search');
-      const filterBtns = document.querySelectorAll('.filtre');
+      const filterBtns = document.querySelectorAll('.filtre[data-filtre]');
+      const metierBtns = document.querySelectorAll('.filtre[data-metier]');
+      const voirAussi = document.getElementById('voir-aussi');
       const viewBtns = document.querySelectorAll('.view-btn');
       const workList = document.getElementById('liste');
       const items = workList ? workList.querySelectorAll('.work-item') : [];
@@ -281,27 +305,48 @@
       const resetBtn = document.getElementById('reset-filters');
 
       let activeCategory = 'tous';
+      let activeMetier = 'tous';
       let searchQuery = '';
+
+      // Minuscules sans accents : « controle » doit trouver « contrôle ».
+      const norm = s => (s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+
+      // Compétences exercées en mission : elles n'ont pas de projet public,
+      // la recherche renvoie donc vers la bonne ligne du CV ou le mémoire.
+      const AILLEURS = [
+        { mots: ['itgc', 'itac', 'audit it', 'controle interne', 'controles generaux', 'risque', 'erp', 'sap', 'alteryx', 'mazars'],
+          href: 'cv.html', fr: "Auditeur IT chez Forvis Mazars : ITGC, ITAC, revue de migrations SAP, dans le CV", en: 'IT auditor at Forvis Mazars: ITGC, ITAC, SAP migration reviews, in the resume' },
+        { mots: ['audit', 'ia generative', 'iag', 'memoire', 'enquete', 'statistique'],
+          href: 'memoire.html', fr: "Mémoire de M2 : l'IA générative en audit, enquête auprès de 67 auditeurs", en: "Master's thesis: generative AI in audit, a survey of 67 auditors" }
+      ];
+
+      function renderAilleurs(query, en) {
+        if (!voirAussi) return;
+        const liens = AILLEURS.filter(a =>
+          (query.length > 2 && a.mots.some(m => m.includes(query) || query.includes(m))) || (!query && activeMetier === 'audit'));
+        voirAussi.hidden = liens.length === 0;
+        voirAussi.innerHTML = liens.length === 0 ? '' : '<strong>' + (en ? 'Also on this site' : 'À voir aussi') + '</strong>' +
+          liens.map(a => '<a href="' + a.href + '">' + (en ? a.en : a.fr) + ' →</a>').join('');
+      }
 
       function filterProjects() {
         let count = 0;
         const total = items.length;
-        const query = searchQuery.trim().toLowerCase();
+        const query = norm(searchQuery.trim());
 
         items.forEach(item => {
           const familles = (item.getAttribute('data-familles') || '').split(' ');
-          const title = (item.querySelector('.work-title')?.textContent || '').toLowerCase();
-          const desc = (item.querySelector('.work-desc')?.textContent || '').toLowerCase();
-          const index = (item.querySelector('.work-index')?.textContent || '').toLowerCase();
-          const tags = Array.from(item.querySelectorAll('.tag')).map(t => t.textContent.toLowerCase()).join(' ');
-          
-          const mots = (item.getAttribute('data-mots') || '').toLowerCase();
-          const textContent = `${title} ${desc} ${index} ${tags} ${familles.join(' ')} ${mots}`;
+          const lire = sel => item.querySelector(sel)?.textContent || '';
+          const metiers = (item.getAttribute('data-metiers') || '').split(' ');
+          const tags = Array.from(item.querySelectorAll('.tag')).map(t => t.textContent).join(' ');
+          const textContent = norm([lire('.work-title'), lire('.work-desc'), lire('.work-index'), tags,
+            familles.join(' '), item.getAttribute('data-mots')].join(' '));
 
           const matchesCategory = (activeCategory === 'tous') || familles.includes(activeCategory);
+          const matchesMetier = (activeMetier === 'tous') || metiers.includes(activeMetier);
           const matchesSearch = !query || textContent.includes(query);
 
-          if (matchesCategory && matchesSearch) {
+          if (matchesCategory && matchesMetier && matchesSearch) {
             item.removeAttribute('hidden');
             count++;
           } else {
@@ -309,11 +354,13 @@
           }
         });
 
+        renderAilleurs(query, (window.i18nLang ? window.i18nLang() : localStorage.getItem('lang')) === 'en');
+
         // Le compteur est écrit en JS : le moteur i18n ne peut pas l'atteindre,
         // c'est donc ici qu'on choisit la langue.
         if (compteEl) {
           const en = (window.i18nLang ? window.i18nLang() : localStorage.getItem('lang')) === 'en';
-          const filtered = query || activeCategory !== 'tous';
+          const filtered = query || activeCategory !== 'tous' || activeMetier !== 'tous';
           if (en) {
             compteEl.textContent = filtered
               ? `${count} project${count > 1 ? 's' : ''} found out of ${total}`
@@ -340,6 +387,15 @@
         });
       });
 
+      metierBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          metierBtns.forEach(b => b.setAttribute('aria-pressed', 'false'));
+          btn.setAttribute('aria-pressed', 'true');
+          activeMetier = btn.getAttribute('data-metier') || 'tous';
+          filterProjects();
+        });
+      });
+
       // Search Input
       if (searchInput) {
         searchInput.addEventListener('input', (e) => {
@@ -354,6 +410,8 @@
           if (searchInput) searchInput.value = '';
           searchQuery = '';
           activeCategory = 'tous';
+          activeMetier = 'tous';
+          metierBtns.forEach(b => b.setAttribute('aria-pressed', b.getAttribute('data-metier') === 'tous' ? 'true' : 'false'));
           filterBtns.forEach(b => b.setAttribute('aria-pressed', b.getAttribute('data-filtre') === 'tous' ? 'true' : 'false'));
           filterProjects();
           // le bouton vient de disparaître avec l'état vide : rendre le focus au champ

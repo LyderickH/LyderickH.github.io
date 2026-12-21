@@ -52,15 +52,66 @@
     container.setAttribute('role', 'group');
     if (captionBox) captionBox.setAttribute('aria-live', 'polite');
 
-    /* Lien d'agrandissement : une capture de tableau de bord à 360 px de
-       large est illisible, on doit pouvoir l'ouvrir en taille réelle. */
+    /* Barre de commandes sous l'image : posés dessus, les flèches et le
+       compteur cachaient des chiffres. Les pages gardent leur balisage. */
+    if (wrapper && prev && next) {
+      var bar = document.createElement('div');
+      bar.className = 'slider-bar';
+      [prev, counter, container.querySelector('.slide-indicators'), next].forEach(function (el) {
+        if (el) bar.appendChild(el);
+      });
+      wrapper.insertAdjacentElement('afterend', bar);
+    }
+
+    /* Visionneuse : une capture de tableau de bord à 360 px de large est
+       illisible. Elle s'ouvre en taille réelle, défile dans les deux sens et
+       garde sa légende. Sans <dialog>, le lien ouvre l'image. */
     var zoom = null;
+    var viewer = null;
+    var viewerImg, viewerTitle, viewerText, viewerClose, viewerFit, viewerPrev, viewerNext;
     if (captionBox) {
       zoom = document.createElement('a');
       zoom.className = 'section-link';
       zoom.target = '_blank';
       zoom.rel = 'noopener';
       captionBox.appendChild(zoom);
+
+      if (typeof HTMLDialogElement === 'function') {
+        viewer = document.createElement('dialog');
+        viewer.className = 'viewer';
+        viewer.innerHTML =
+          '<div class="viewer-bar"><button type="button" class="slide-btn" data-v="prev">‹</button>' +
+          '<button type="button" class="slide-btn" data-v="next">›</button>' +
+          '<button type="button" class="btn" data-v="fit"></button>' +
+          '<button type="button" class="btn btn-primary" data-v="close"></button></div>' +
+          '<div class="viewer-stage" tabindex="0"><img alt=""></div>' +
+          '<div class="viewer-caption"><strong></strong> <span></span></div>';
+        document.body.appendChild(viewer);
+        viewerImg = viewer.querySelector('img');
+        viewerTitle = viewer.querySelector('.viewer-caption strong');
+        viewerText = viewer.querySelector('.viewer-caption span');
+        viewerPrev = viewer.querySelector('[data-v="prev"]');
+        viewerNext = viewer.querySelector('[data-v="next"]');
+        viewerFit = viewer.querySelector('[data-v="fit"]');
+        viewerClose = viewer.querySelector('[data-v="close"]');
+        viewerPrev.addEventListener('click', function () { show(current - 1); });
+        viewerNext.addEventListener('click', function () { show(current + 1); });
+        viewerClose.addEventListener('click', function () { viewer.close(); });
+        viewerFit.addEventListener('click', function () { viewer.classList.toggle('is-fit'); show(current); });
+        viewer.addEventListener('click', function (e) { if (e.target === viewer) viewer.close(); });
+        viewer.addEventListener('close', function () { document.documentElement.style.overflow = ''; });
+
+        var openViewer = function (e) {
+          if (e.metaKey || e.ctrlKey || e.shiftKey) return;
+          e.preventDefault();
+          document.documentElement.style.overflow = 'hidden';
+          viewer.showModal();
+          show(current);
+        };
+        zoom.addEventListener('click', openViewer);
+        for (var z = 0; z < slides.length; z++) slides[z].addEventListener('click', openViewer);
+        container.classList.add('has-viewer');
+      }
     }
 
     function captionSet() {
@@ -105,7 +156,22 @@
 
       if (zoom) {
         zoom.href = slides[current].currentSrc || slides[current].src;
-        zoom.textContent = en ? 'Open the image full size ↗' : "Ouvrir l'image en taille réelle ↗";
+        zoom.textContent = en ? 'Enlarge the image' : "Agrandir l'image";
+      }
+
+      if (viewer) {
+        viewer.setAttribute('aria-label', en ? 'Enlarged image' : 'Image agrandie');
+        viewerPrev.setAttribute('aria-label', en ? 'Previous image' : 'Image précédente');
+        viewerNext.setAttribute('aria-label', en ? 'Next image' : 'Image suivante');
+        viewerFit.textContent = viewer.classList.contains('is-fit')
+          ? (en ? 'Actual size' : 'Taille réelle') : (en ? 'Fit to screen' : "Ajuster à l'écran");
+        viewerClose.textContent = en ? 'Close' : 'Fermer';
+        if (viewer.open) {
+          viewerImg.src = slides[current].currentSrc || slides[current].src;
+          viewerImg.alt = slides[current].alt;
+          viewerTitle.textContent = caption ? caption.title + (en ? ':' : '\u00a0:') : '';
+          viewerText.textContent = caption ? caption.text : '';
+        }
       }
     }
 
@@ -124,6 +190,13 @@
       if (e.key !== 'ArrowLeft' && e.key !== 'ArrowRight') return;
       var tag = (document.activeElement || {}).tagName;
       if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return;
+
+      if (viewer && viewer.open) {
+        // Dans la visionneuse, les flèches font défiler l'image quand elle a le focus
+        if (document.activeElement && document.activeElement.className === 'viewer-stage') return;
+        show(e.key === 'ArrowLeft' ? current - 1 : current + 1);
+        return;
+      }
 
       var box = container.getBoundingClientRect();
       if (box.bottom < 0 || box.top > window.innerHeight) return;

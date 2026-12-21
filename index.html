@@ -34,8 +34,19 @@
 
   <main id="contenu">
 
-    <div class="container une" id="projets">
-      <section class="une-article">
+    <div class="container une">
+      <section class="une-profil" aria-label="Profil" data-en-aria-label="Profile">
+        <div class="portrait"><img src="portrait-detoure.webp" alt="Portrait de Lydérick Henry" data-en-alt="Portrait of Lydérick Henry" width="800" height="794"></div>
+        <p class="hero-role" data-en="Financial accounting advisory consultant (FAAS) at &lt;strong&gt;EY&lt;/strong&gt;, Lille">Consultant en conseil comptable et financier (FAAS) chez <strong>EY</strong>, à Lille</p>
+        <p class="hero-lead" data-en="I combine &lt;span class=&quot;hl&quot;&gt;accounting with data&lt;/span&gt;, after four years of work-study in accounting, management control and IT audit. My reflex: automate whatever repeats.">J'allie <span class="hl">la comptabilité à la data</span>, après quatre ans d'alternance en comptabilité, contrôle de gestion et audit IT. Mon réflexe : automatiser ce qui se répète.</p>
+        <p class="hero-note" data-en="In post, and open to conversations about reporting automation, internal control and planning tools.">En poste, et ouvert aux échanges sur l'automatisation du reporting, le contrôle interne et les outils de pilotage.</p>
+        <div class="hero-actions">
+            <a href="#projets" class="btn btn-primary" data-i18n="home.cta_projects" data-en="View the projects">Voir les projets</a>
+            <a href="cv.html" class="btn" data-i18n="home.cta_cv" data-en="View the resume">Consulter le CV</a>
+          </div>
+      </section>
+
+      <section class="une-article" id="projets">
         <h2 class="une-label" data-en="Featured project">Projet phare</h2>
         <a href="projet11.html" class="featured">
           <h3 class="featured-title" data-en="TruKoda: is that really your supplier on the phone?">TruKoda : est-ce vraiment votre fournisseur au téléphone ?</h3>
@@ -46,16 +57,6 @@
           <p class="featured-desc" data-en="3rd place at the Vibe Coding Arena II (EuraTechnologies, Lille). Team captain and sole developer, I built and deployed in one weekend, with Claude Code, an application against transfer fraud: before a sensitive payment, the person you call back gives a code that changes every 5 minutes.">3e place à la Vibe Coding Arena II (EuraTechnologies, Lille). Capitaine et seul développeur, j'ai construit et mis en ligne en un week-end, avec Claude Code, une application contre la fraude au virement : avant un paiement sensible, la personne rappelée donne un code qui change toutes les 5 minutes.</p>
           <div class="featured-foot"><span class="side-link" data-en="View the project →">Voir le projet →</span></div>
         </a>
-      </section>
-
-      <section class="une-profil" aria-label="Profil" data-en-aria-label="Profile">
-        <div class="portrait"><img src="portrait-detoure.webp" alt="Portrait de Lydérick Henry" data-en-alt="Portrait of Lydérick Henry" width="800" height="794"></div>
-        <p class="hero-role" data-en="FAAS consultant at &lt;strong&gt;EY&lt;/strong&gt;, Lille · open to conversations">Consultant FAAS chez <strong>EY</strong>, à Lille · ouvert aux échanges</p>
-        <p class="hero-lead" data-i18n="home.lead" data-en="I combine &lt;span class=&quot;hl&quot;&gt;accounting with data&lt;/span&gt; to create insight. Automation is where I add value.">J'allie <span class="hl">la comptabilité à la data</span> pour créer des insights. L'automatisation, ma valeur ajoutée.</p>
-        <div class="hero-actions">
-            <a href="#projets" class="btn btn-primary" data-i18n="home.cta_projects" data-en="View the projects">Voir les projets</a>
-            <a href="cv.html" class="btn" data-i18n="home.cta_cv" data-en="View the resume">Consulter le CV</a>
-          </div>
       </section>
     </div>
 
@@ -70,6 +71,17 @@
 
         <div class="work-list work-list--rules">
 
+          <a href="projet12.html" class="work-item">
+            <div class="work-media">
+              <img src="projets/projet12/cover.webp" alt="Accueil de Lumina 2026 Planner : au rythme actuel, 2026 atterrit à 486,6 M USD, 0,4 % sous le budget" data-en-alt="Lumina 2026 Planner home: at today's pace, 2026 lands at USD 486.6M, 0.4% under budget" loading="lazy" width="1280" height="750">
+            </div>
+            <div>
+              <span class="work-index" data-en="Budget planning · Pigment">Pilotage budgétaire · Pigment</span>
+              <h3 class="work-title" data-en="Lumina: where will the year land?">Lumina : où l'année va-t-elle atterrir ?</h3>
+              <p class="work-desc" data-en="A planning page for a CFO: where 2026 lands against budget, why (price, not volume), and what six levers would change.">Une page de pilotage pour directeur financier : où 2026 atterrit face au budget, pourquoi (le prix, pas le volume), et ce que changeraient six leviers.</p>
+            </div>
+          </a>
+
           <a href="projet8.html" class="work-item">
             <div class="work-media">
               <img src="projets/projet8/pbi_page-0002.webp" alt="Page « Profil de risque croisé » du dashboard : indice de coût assurance par tranche d'âge et type de véhicule" data-en-alt="Cross-risk profile page of the dashboard: insurance cost index by age band and vehicle type" loading="lazy" width="1600" height="925">
@@ -83,23 +95,12 @@
 
           <a href="projet9.html" class="work-item">
             <div class="work-media">
-              <img src="projets/projet9/image-1784405802425.webp" alt="Matrice Power BI « Suivi Réel vs Budget » par service, avec écarts et commentaire automatique des dérives" data-en-alt="Power BI matrix &quot;Actual vs Budget&quot; by department, with variances and automatic comment on overruns" loading="lazy" width="1270" height="795">
+              <img src="projets/projet9/matrice-reel-budget.webp" alt="Matrice Power BI « Suivi Réel vs Budget » par service, avec écarts et commentaire automatique des dérives" data-en-alt="Power BI matrix &quot;Actual vs Budget&quot; by department, with variances and automatic comment on overruns" loading="lazy" width="960" height="709">
             </div>
             <div>
               <span class="work-index" data-en="Management control · Power BI and AI">Contrôle de gestion · Power BI et IA</span>
               <h3 class="work-title" data-en="Power BI × Claude">Power BI × Claude</h3>
               <p class="work-desc" data-en="Track actuals against budget, department by department, with an automatic comment on overruns: a Power BI report built by an agentic AI.">Suivre le réel face au budget, service par service, avec un commentaire automatique des dérives : un rapport Power BI construit par une IA agentique.</p>
-            </div>
-          </a>
-
-          <a href="projet3.html" class="work-item">
-            <div class="work-media">
-              <img src="projets/Tableau%20des%20sig.webp" alt="Tableau Excel des soldes intermédiaires de gestion" data-en-alt="Excel table of intermediate management balances" loading="lazy" width="760" height="332">
-            </div>
-            <div>
-              <span class="work-index" data-en="Financial analysis · Excel">Analyse financière · Excel</span>
-              <h3 class="work-title" data-en="Excel - Financial Statements, Cash Flow &amp; Ratios">Excel - SIG, CAF et ratios</h3>
-              <p class="work-desc" data-en="Read a company's financial health over three years: restated income statement, operating cash flow and ratios computed automatically.">Lire la santé financière d'une entreprise sur trois exercices : soldes intermédiaires de gestion, CAF et ratios calculés automatiquement.</p>
             </div>
           </a>
 

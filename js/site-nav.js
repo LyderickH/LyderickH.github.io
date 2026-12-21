@@ -174,18 +174,18 @@
      L'ordre et les titres reprennent ceux de projets.html : en ajoutant un
      projet là-bas, l'ajouter aussi dans PROJECTS. */
   var PROJECTS = [
-    { page: 'projet12', fr: "Lumina 2026 Planner : où l'année va-t-elle atterrir ?", en: 'Lumina 2026 Planner: Where Will the Year Land?' },
-    { page: 'projet11', fr: 'TruKoda : contrer la fraude au virement', en: 'TruKoda: Stopping Transfer Fraud' },
-    { page: 'projet8',  fr: 'Power BI - Analyse Accidents et Assurance', en: 'Power BI - Road Accident & Insurance Analysis' },
-    { page: 'projet9',  fr: 'Power BI × Claude', en: 'Power BI × Claude' },
-    { page: 'projet10', fr: "Regex par l'exemple", en: 'Regex by Example' },
-    { page: 'projet1',  fr: 'Power BI - Analyse Immobilière', en: 'Power BI - Real Estate Analysis' },
-    { page: 'projet2',  fr: 'Power BI - Suivi Bancaire', en: 'Power BI - Banking Tracker' },
-    { page: 'projet7',  fr: 'Pipeline de données GCP', en: 'GCP Data Pipeline' },
+    { page: 'projet12', fr: 'Lumina 2026 Planner : où l\'année va-t-elle atterrir ?', en: 'Lumina 2026 Planner: Where Will the Year Land?' },
+    { page: 'projet11', fr: 'TruKoda : contrer la fraude au virement', en: 'TruKoda: Stopping Transfer Fraud' },
+    { page: 'projet8',  fr: 'Accidents de la route : quels profils coûtent le plus à l\'assureur ?', en: 'Road accidents: which profiles cost the insurer most?' },
+    { page: 'projet9',  fr: 'Réel contre budget : un rapport Power BI construit avec une IA', en: 'Actual against budget: a Power BI report built with an AI' },
+    { page: 'projet10', fr: 'Regex par l\'exemple : déduire un motif depuis vos données', en: 'Regex by Example: Deduce Patterns From Data' },
+    { page: 'projet1',  fr: 'Immobilier français : où le rendement locatif est-il le plus fort ?', en: 'French property: where is the rental yield highest?' },
+    { page: 'projet2',  fr: 'Suivi bancaire : où le budget dérape-t-il ?', en: 'Banking tracker: where does the budget slip?' },
+    { page: 'projet7',  fr: 'Du questionnaire au tableau de bord : un pipeline GCP', en: 'From questionnaire to dashboard: a GCP pipeline' },
     { page: 'projet4',  fr: 'Revue de presse automatisée', en: 'Automated Press Review' },
-    { page: 'projet5',  fr: 'Power BI - Dashboard Restauration', en: 'Power BI - Restaurant Dashboard' },
-    { page: 'projet6',  fr: 'Tableau - Analyse Financière', en: 'Tableau - Investor Behaviour Analysis' },
-    { page: 'projet3',  fr: 'Excel - SIG, CAF et Ratios', en: 'Excel - Financial Statements, Cash Flow & Ratios' }
+    { page: 'projet5',  fr: 'Restauration : le budget est-il tenu ?', en: 'Restaurant chain: is the budget on track?' },
+    { page: 'projet6',  fr: 'Épargnants : que préfèrent-ils, et pourquoi ?', en: 'Investors: what do they prefer, and why?' },
+    { page: 'projet3',  fr: 'SIG, CAF et ratios : lire la santé d\'une entreprise', en: 'Income statement, cash flow and ratios: reading a company\'s health' }
   ];
 
   function initPageEnd() {
