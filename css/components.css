@@ -568,6 +568,11 @@
 
 .side-card:hover h3 { color: var(--accent); }
 
+/* Carte à deux liens : le mémoire, puis la soutenance et sa note */
+.side-main { display: block; color: inherit; text-decoration: none; }
+.side-extra { display: inline-block; margin-top: var(--space-5); }
+.side-card .side-note { margin: var(--space-2) 0 0; font-size: 0.92rem; color: var(--ink-faint); }
+
 .side-card p { color: var(--ink-soft); max-width: 62ch; margin-bottom: var(--space-5); }
 
 .side-link {
@@ -1096,6 +1101,9 @@
 }
 
 .modern-btn:hover { border-color: var(--accent); color: var(--accent); }
+
+.modern-btn.has-note { flex-direction: column; align-items: flex-start; justify-content: center; gap: var(--space-1); }
+.btn-note { font-size: 0.85rem; font-weight: 400; line-height: 1.45; color: var(--ink-faint); }
 
 /* Format du fichier, aligné à droite : on sait ce qu'on ouvre avant de cliquer */
 .doc-format {
