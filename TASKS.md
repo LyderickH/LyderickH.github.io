@@ -186,3 +186,10 @@ Points faibles relevés, à corriger après accord de Lydérick :
 - [ ] Accueil en anglais : la diapositive TruKoda reste en français
 - [ ] Adresse et âge retirés du CV, mais toujours lisibles dans l'historique git public
 - [ ] Relancer `node generer-cv-pdf.js` après chaque modification du CV A4
+
+# CV : missions EY et Prix IFACI (25 déc. 2026)
+
+- [x] Expérience EY réécrite (projets data, workflows Alteryx, contrôles ITAC / IPE) : CV web, CV A4, PDF FR et EN
+- [x] Prix Étudiant IFACI 2027 (finaliste) et Microsoft Fabric ajoutés au CV
+- [x] « À propos » : phrase EY mise à jour
+- [ ] Après la soutenance du 12 janvier 2027 : mettre à jour la ligne du prix (CV, accueil, mémoire)
