@@ -129,6 +129,20 @@ a.bouton { text-decoration: none; }
 .verdict .ico { width: 1em; height: 1em; stroke-width: 2.6; }
 .verdict.non { border-color: var(--orange-fonce); background: var(--orange-pale); color: var(--orange-fonce); }
 .verdict.tendance { border-style: dashed; }
+/* Six hypothèses, révélées sur place : à venir (case vide), en cours (agrandie), passée (estompée) */
+#hypotheses .hy { transition: transform 0.7s cubic-bezier(0.22, 0.8, 0.24, 1), opacity 0.35s, background-color 0.35s, border-color 0.35s, box-shadow 0.35s; }
+#hypotheses .hy:nth-child(1) { transform-origin: 0 0; } #hypotheses .hy:nth-child(2) { transform-origin: 50% 0; } #hypotheses .hy:nth-child(3) { transform-origin: 100% 0; }
+#hypotheses .hy:nth-child(4) { transform-origin: 0 50%; } #hypotheses .hy:nth-child(6) { transform-origin: 100% 50%; }
+#hypotheses .hy > p, #hypotheses .bande { transition: opacity 0.35s; }
+#hypotheses .hy .verdict { transform-origin: 0 50%; transition: opacity 0.3s, transform 0.4s cubic-bezier(0.22, 0.8, 0.24, 1); }
+#hypotheses .hy.avenir { background: transparent; border-color: transparent; outline: 0.1em dashed var(--trait-fort); outline-offset: -0.1em; }
+#hypotheses .hy.avenir > p, #hypotheses .bande.avenir { opacity: 0; }
+#hypotheses .hy.avenir .verdict { opacity: 0; transform: scale(1.35); }
+#hypotheses .hy.encours { position: relative; z-index: 2; transform: scale(1.14); box-shadow: 0 0.4em 1.2em rgba(7, 54, 63, 0.14); }
+#hypotheses .hy.encours .verdict { transition-delay: 1.1s; }
+#hypotheses .hy.passee { opacity: 0.6; }
+#hypotheses .fige, #hypotheses .fige * { transition: none !important; }
+@media (prefers-reduced-motion: reduce) { #hypotheses .scene * { transition: none !important; } }
 .pied { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4em 0.5em; }
 .pied .a-droite { margin-left: auto; display: flex; align-items: center; gap: 0.4em; }
 
@@ -679,7 +693,7 @@ a.bouton { text-decoration: none; }
     </section>
     <section class="slide " id="hypotheses" data-section="memoire" data-temps="35">
       <div class="scene">
-<h2 class="titre">Six hypothèses, six verdicts</h2><div class="six"><article class="carte hy non"><p class="hy-c">H1</p><p class="hy-r">Utilité → Usage</p><p><span class="verdict non"><svg class="ico" aria-hidden="true"><use href="#i-croix"/></svg>Infirmée</span></p></article><article class="carte hy "><p class="hy-c">H2</p><p class="hy-r">Facilité → Usage</p><p><span class="verdict "><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Confirmée</span></p></article><article class="carte hy "><p class="hy-c">H3</p><p class="hy-r">Risques → Frein</p><p><span class="verdict "><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Confirmée</span></p></article><article class="carte hy tendance"><p class="hy-c">H4a</p><p class="hy-r">Maîtrise modère les risques</p><p><span class="verdict tendance" data-m="H4a"><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Tendance confirmée</span></p></article><article class="carte hy non"><p class="hy-c">H4b</p><p class="hy-r">Maîtrise → Scepticisme</p><p><span class="verdict non" data-m="H4b"><svg class="ico" aria-hidden="true"><use href="#i-croix"/></svg>Infirmée</span></p></article><article class="carte hy non"><p class="hy-c">H4c</p><p class="hy-r">Risques → Érosion du scepticisme</p><p><span class="verdict non" data-m="H4c"><svg class="ico" aria-hidden="true"><use href="#i-croix"/></svg>Infirmée</span></p></article></div><p class="bande noire"><b class="b-lab">Lecture</b><span>Trois confirmées, dont une en tendance&nbsp;; trois infirmées</span></p>
+<h2 class="titre">Six hypothèses, six verdicts</h2><div class="six"><article class="carte hy non"><p class="hy-c">H1</p><p class="hy-r">Utilité → Usage</p><p><span class="verdict non"><svg class="ico" aria-hidden="true"><use href="#i-croix"/></svg>Infirmée</span></p></article><article class="carte hy "><p class="hy-c">H2</p><p class="hy-r">Facilité → Usage</p><p><span class="verdict "><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Confirmée</span></p></article><article class="carte hy "><p class="hy-c">H3</p><p class="hy-r">Risques → Frein</p><p><span class="verdict "><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Confirmée</span></p></article><article class="carte hy tendance"><p class="hy-c">H4a</p><p class="hy-r">Maîtrise modère les risques</p><p><span class="verdict tendance"><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Tendance confirmée</span></p></article><article class="carte hy non"><p class="hy-c">H4b</p><p class="hy-r">Maîtrise → Scepticisme</p><p><span class="verdict non"><svg class="ico" aria-hidden="true"><use href="#i-croix"/></svg>Infirmée</span></p></article><article class="carte hy non"><p class="hy-c">H4c</p><p class="hy-r">Risques → Érosion du scepticisme</p><p><span class="verdict non"><svg class="ico" aria-hidden="true"><use href="#i-croix"/></svg>Infirmée</span></p></article></div><p class="bande noire"><b class="b-lab">Lecture</b><span>Trois confirmées, dont une en tendance&nbsp;; trois infirmées</span></p>
       </div>
       <aside class="note"></aside>
     </section>
@@ -1735,9 +1749,10 @@ else{let auto=false,av=0;function taille(){const k=Math.min(innerWidth/W,innerHe
     if (s.id === 'scepticisme') { tourner(reculer, true); }
     if (s.id === 'ia-utilisees') { voir(reculer ? 2 : 0, false); }
     if (s.id === 'ia') { jouerMeca(); }
+    if (s.id === 'hypotheses') { montrerHyp(reculer ? hyps.length : 0, true); }
     var scene = s.querySelector('.scene');
     if (!scene || reduit.matches || !scene.animate) { return; }
-    var l = blocs(scene).filter(function (e) { return !sauf.some(function (x) { return x === e || x.contains(e); }); });
+    var l = blocs(scene).filter(function (e) { return !(s.id === 'hypotheses' && e.matches('.hy, .bande')) && !sauf.some(function (x) { return x === e || x.contains(e); }); });
     var pas = Math.min(75, 560 / Math.max(1, l.length)), douce = 'cubic-bezier(0.2, 0.8, 0.2, 1)';
     l.forEach(function (e, k) {
       if (sauf.some(function (x) { return e.contains(x); })) { return; }
@@ -1846,6 +1861,25 @@ else{let auto=false,av=0;function taille(){const k=Math.min(innerWidth/W,innerHe
   }
   tournes.forEach(function (b) { b.addEventListener('click', function () { b.style.setProperty('--d', '0s'); b.setAttribute('aria-pressed', String(!tourne(b))); majTout(); }); });
   $('s-tout').addEventListener('click', function () { tourner(!tournes.every(tourne)); });
+  /* ---------- Six hypothèses : une par une, sur place ---------- */
+  var hyps = tous('#hypotheses .hy'), lectureHyp = document.querySelector('#hypotheses .bande'), hyp = hyps.length;   // hyps.length = diapositive complète
+  function classerHyp(n) {
+    hyps.forEach(function (c, i) {
+      c.classList.toggle('avenir', i > n); c.classList.toggle('encours', i === n); c.classList.toggle('passee', i < n && n < hyps.length);
+      c.setAttribute('aria-hidden', String(i > n));
+    });
+    lectureHyp.classList.toggle('avenir', n < hyps.length);
+    lectureHyp.setAttribute('aria-hidden', String(n < hyps.length));
+  }
+  function montrerHyp(n, arrivee) {
+    hyp = n;
+    if (arrivee) {                         // état de départ posé sans animation
+      var scene = hyps[0].closest('.scene');
+      scene.classList.add('fige'); classerHyp(n === hyps.length ? n : -1); void scene.offsetWidth; scene.classList.remove('fige');
+    }
+    classerHyp(n);
+  }
+  document.querySelector('#hypotheses .six').addEventListener('click', function () { if (hyp < hyps.length) { montrerHyp(hyp + 1); } });
   /* ---------- Répondants : profil, outils, tâches ---------- */
   var vues = tous('.vue'), boutonsVue = tous('.vue-b'), vue = 0;
   var TITRES = [T('Qui sont mes 67 répondants~?'), T('Quelles IA utilisent-ils~?'), T('Pour quelles tâches~?')];
@@ -1883,6 +1917,7 @@ else{let auto=false,av=0;function taille(){const k=Math.min(innerWidth/W,innerHe
   });
   function passer(d) {
     cacherBulle();
+    if (slides[courant].id === 'hypotheses' && visee === courant && hyp + d >= 0 && hyp + d <= hyps.length) { montrerHyp(hyp + d); return; }
     if (slides[courant].id === 'ia-utilisees' && visee === courant && vues[vue + d]) { voir(vue + d, true); return; }
     var x = films.filter(function (y) { return y.s === slides[courant]; })[0], f = x && film(x);
     if (f && visee === courant) {
